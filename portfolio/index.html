@@ -20,682 +20,509 @@
   "url": "https://portfolio.kaustubhsstuff.com/",
   "address": { "@type": "PostalAddress", "addressLocality": "Dublin", "addressCountry": "IE" },
   "alumniOf": "Technological University Dublin",
-  "worksFor": { "@type": "Organization", "name": "Orcawise" },
   "knowsAbout": ["Multi-agent systems", "LLM pipelines", "RAG", "Python", "TypeScript", "Java", "Go", "FastAPI", "Spring Boot", "Next.js", "PostgreSQL", "pgvector", "Docker", "Kubernetes"],
   "sameAs": ["https://github.com/KaustubhTrivedi", "https://www.linkedin.com/in/kaustubhtrivedi777-software-engineer/"]
 }
 </script>
-<meta name="theme-color" content="#F7F6F2">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231747E5'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' fill='%23F7F6F2' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>
-  /* Applied before first paint so the page never flashes the wrong theme. */
-  (function () {
-    try {
-      var saved = localStorage.getItem('theme');
-      if (saved === 'dark' || saved === 'light') {
-        document.documentElement.setAttribute('data-theme', saved);
-      }
-    } catch (e) {}
-  })();
-</script>
+<meta name="theme-color" content="#f6f7f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%239bd37a'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' fill='%231c2118' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="portrait.webp?v=3" fetchpriority="high">
 <style>
-  /* ---- Palette ----
-     Light is the original paper-and-ink scheme. Dark keeps the same
-     relationships — near-black paper, warm off-white ink, one blue accent —
-     with the accent lifted for contrast against the dark ground. */
-  :root {
-    --bg: #F7F6F2;
-    --surface: #FFFFFF;
-    --ink: #16181A;
-    --ink-2: #3E4348;
-    --muted: #6B7075;
-    --faint: #9AA0A6;
-    --rule: #DEDBD4;
-    --rule-soft: #E8E5DE;
-    --rule-strong: #C6C2B9;
-    --accent: #1747E5;
-    --accent-strong: #133BBC;
-    --on-accent: #F7F6F2;
-    --on-accent-rule: rgba(247,246,242,.4);
-    --error: #A6483C;
-    --portrait-filter: none;
-    --card-shadow: 0 24px 60px rgba(22,24,26,.08);
-    color-scheme: light;
-  }
-  :root[data-theme="dark"] {
-    --bg: #101113;
-    --surface: #17191C;
-    --ink: #ECEAE4;
-    --ink-2: #B2B7BC;
-    --muted: #8A9097;
-    --faint: #6E747B;
-    --rule: #2A2D32;
-    --rule-soft: #212429;
-    --rule-strong: #474C53;
-    --accent: #6E93FF;
-    --accent-strong: #8FACFF;
-    --on-accent: #0D0F12;
-    --on-accent-rule: rgba(13,15,18,.4);
-    --error: #E08A7E;
-    --portrait-filter: brightness(.9);
-    --card-shadow: 0 24px 60px rgba(0,0,0,.35);
-    color-scheme: dark;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #101113;
-      --surface: #17191C;
-      --ink: #ECEAE4;
-      --ink-2: #B2B7BC;
-      --muted: #8A9097;
-      --faint: #6E747B;
-      --rule: #2A2D32;
-      --rule-soft: #212429;
-      --rule-strong: #474C53;
-      --accent: #6E93FF;
-      --accent-strong: #8FACFF;
-      --on-accent: #0D0F12;
-      --on-accent-rule: rgba(13,15,18,.4);
-      --error: #E08A7E;
-      --portrait-filter: brightness(.9);
-    --card-shadow: 0 24px 60px rgba(0,0,0,.35);
-      color-scheme: dark;
-    }
-  }
+/* Duet tokens, Garden theme. Light only. */
+@font-face{font-family:"Fraunces Soft";src:url(FrauncesSoft-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(HankenGrotesk-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;
+ --ink:#1c2118;
+ --ink-2:#4c5546;
+ --ink-3:#5d6656;
+ --paper:#ffffff;
+ --surface:#f6f7f0;
+ --surface-2:#eef0e4;
+ --raised:#ffffff;
+ --line:#e3e6d6;
+ --line-control:#7a836f;
+ --action:#9bd37a;
+ --warm:#ffb59e;
+ --play:#f6dd6a;
+ --extra:#b9d8f2;
+ --on-accent:#1c2118;
+ --space-1:8px;
+ --space-2:12px;
+ --space-3:16px;
+ --space-4:24px;
+ --space-5:32px;
+ --space-6:48px;
+ --space-7:64px;
+ --radius-card:20px;
+ --radius-media:16px;
+ --radius-pill:999px;
+ --text-display:clamp(2.25rem, 1.4rem + 3.5vw, 4rem);
+ --text-title:clamp(1.5rem, 1.2rem + 1.5vw, 2.625rem);
+ --text-lead:clamp(1.125rem, 1.06rem + 0.35vw, 1.375rem);
+ --text-body:clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+ --gap-page:clamp(0.625rem, 2vw, 1.5rem);
+ --gap-box:clamp(1.25rem, 4vw, 3rem);
+ --gap-gutter:clamp(1.25rem, 6.5vw, 4rem);
+ --gap-section:clamp(2rem, 8vw, 7.5rem);
+ --shadow-lift:0 30px 40px -15px rgba(40,30,30,0.22);
+ --shadow-float:0 50px 80px -15px rgba(40,30,30,0.16);
+ --font-soft:"Fraunces Soft", Fraunces, Georgia, serif;
+ --font-plain:"Hanken Grotesk", system-ui, sans-serif}
+/* Duet components. Every value comes from tokens.json. */
+.duet,.duet *{box-sizing:border-box}
+.duet{font:500 var(--text-body)/1.6 var(--font-plain);color:var(--ink);-webkit-font-smoothing:antialiased}
+.duet p{margin:0;max-width:66ch;text-wrap:pretty}
+.duet :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
-  /* Theme toggle: same mono micro-type as the rest of the masthead. */
-  .theme-toggle {
-    appearance: none; background: transparent; border: 0; cursor: pointer;
-    padding: 0; color: inherit; font: inherit; letter-spacing: inherit;
-    text-transform: inherit; transition: color .15s ease;
-  }
-  .theme-toggle:hover { color: var(--accent); }
+/* Headline and Mark */
+.duet-headline{font:600 var(--text-display)/1.1 var(--font-soft);letter-spacing:-.03em;margin:0;color:var(--ink);text-wrap:balance}
+.duet-headline__plain{display:block;font-family:var(--font-plain);font-weight:400}
+.duet-mark{position:relative;display:inline-block;isolation:isolate}
+.duet-mark::after{content:"";position:absolute;pointer-events:none;background:var(--action);inset:auto -.05em -.16em;height:.26em;-webkit-mask:var(--duet-shape) center/100% 100% no-repeat;mask:var(--duet-shape) center/100% 100% no-repeat;--duet-shape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 22' preserveAspectRatio='none'%3E%3Cpath d='M3 13C60 5 130 3 197 7M36 19C80 13 130 12 172 14' fill='none' stroke='%23000' stroke-width='2.8' stroke-linecap='round'/%3E%3C/svg%3E")}
+.duet-mark--wave::after{background:var(--play);--duet-shape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 22' preserveAspectRatio='none'%3E%3Cpath d='M4 17C40 2 84 6 112 12S168 19 196 7' fill='none' stroke='%23000' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E")}
+.duet-mark--ring::after{z-index:-1;inset:-.06em -.2em -.16em;height:auto;--duet-shape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M112 8C50 0 6 24 5 54S62 95 108 94 196 76 195 46 128 10 62 18' fill='none' stroke='%23000' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E")}
 
-  /* Cross-document view transitions between this page and chat.html.
-     Chrome/Edge 126+ animate the navigation; elsewhere it degrades to a
-     plain navigation with no visual change. */
-  @view-transition { navigation: auto; }
+/* Actions */
+.duet-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.6rem 1.6rem;border:0;border-radius:var(--radius-pill);background:var(--action);color:var(--on-accent);font:500 var(--text-body)/1.4 var(--font-plain);text-decoration:none;cursor:pointer;transition:.2s ease-in-out}
+.duet-button:hover{background:var(--ink);color:var(--paper)}
+.duet-button--warm{background:var(--warm)}
+.duet-button--dark{background:var(--ink);color:var(--paper)}
+.duet-button--warm:hover,.duet-button--dark:hover{background:var(--play);color:var(--on-accent)}
+.duet-button--outline{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.duet-button:disabled{background:var(--surface-2);color:var(--ink-3);box-shadow:none;cursor:not-allowed}
+.duet-icon-button{display:inline-grid;place-items:center;flex:none;width:56px;height:56px;padding:0;border:0;border-radius:50%;background:var(--play);color:var(--on-accent);cursor:pointer;transition:.2s ease-in-out}
+.duet-icon-button:hover{background:var(--action);transform:scale(1.1)}
+.duet-icon-button:disabled{background:var(--surface-2);color:var(--ink-3);transform:none;cursor:not-allowed}
+.duet-icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.duet-arrow-link{display:inline-flex;align-items:center;gap:14px;min-height:44px;color:inherit;font-weight:500;text-underline-offset:4px;transition:gap .2s ease-in-out}
+.duet-arrow-link .duet-icon{width:18px;height:18px}
+.duet-arrow-link:hover{gap:22px;text-decoration:none}
 
-  ::view-transition-group(*) { animation-duration: .45s; animation-timing-function: cubic-bezier(.2,0,0,1); }
-  ::view-transition-old(root) { animation: vt-fade-out .3s cubic-bezier(.4,0,1,1) forwards; }
-  ::view-transition-new(root) { animation: vt-rise-in .45s cubic-bezier(0,0,.2,1) forwards; }
-  @keyframes vt-fade-out { to { opacity: 0 } }
-  @keyframes vt-rise-in { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+/* Containers */
+.duet-band{background:var(--surface);border-radius:var(--radius-card);margin-inline:var(--gap-page);padding:var(--gap-section) var(--gap-gutter)}
+.duet-section{padding:var(--gap-section) calc(var(--gap-page) + var(--gap-gutter))}
+.duet-band>.duet-inner,.duet-section>.duet-inner{max-width:1200px;margin-inline:auto}
+.duet-panel{background:var(--raised);border-radius:var(--radius-card);box-shadow:var(--shadow-float);padding:var(--gap-box)}
+.duet-tile,.duet-media{position:relative;border-radius:var(--radius-card);background:var(--surface);color:var(--ink);transition:.2s ease-in-out}
+.duet-tile{padding:var(--gap-box)}
+.duet-tile__title,.duet-media__title{font:500 var(--text-title)/1.2 var(--font-soft);letter-spacing:-.03em;margin:0;color:inherit}
+.duet-tile__icon{margin-bottom:var(--space-4)}
+.duet-tile__text{margin-top:var(--space-3)!important}
+.duet-tile .duet-arrow-link,.duet-media .duet-arrow-link{margin-top:var(--space-3)}
+.duet-tile .duet-arrow-link::before,.duet-media .duet-arrow-link::before{content:"";position:absolute;inset:0;border-radius:inherit}
+.duet-tile:hover,.duet-tile:focus-within,.duet-media:hover,.duet-media:focus-within{background:var(--duet-fill,var(--play));color:var(--on-accent);transform:translateY(-12px);box-shadow:var(--shadow-lift)}
+.duet-tile:hover .duet-arrow-link,.duet-media:hover .duet-arrow-link{gap:22px;text-decoration:none}
+.duet .duet-tile :focus-visible,.duet .duet-media :focus-visible{outline-color:var(--on-accent)}
+.duet-media{display:flex;flex-direction:column;padding:4px;height:100%}
+.duet-media__picture{aspect-ratio:16/9;border-radius:var(--radius-media) var(--radius-media) 0 0;overflow:hidden;background:var(--surface-2)}
+.duet-media__picture>*{display:block;width:100%;height:100%;object-fit:cover;transition:transform .2s ease-in-out}
+.duet-media:hover .duet-media__picture>*{transform:scale(1.05)}
+.duet-media__body{display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:var(--space-5)}
+.duet-media__meta{font-size:16px;color:var(--ink-3);margin-bottom:var(--space-1)!important}
+.duet-media:hover .duet-media__meta,.duet-media:focus-within .duet-media__meta{color:inherit}
+.duet-media__title{font-size:clamp(1.375rem,1.2rem + .8vw,1.75rem);line-height:1.25;letter-spacing:-.02em}
+.duet-media .duet-arrow-link{margin-top:auto;padding-top:var(--space-3)}
+.duet-blob{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1}
+.duet-blob__shape{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.duet-blob__content{position:relative;width:72%;max-height:100%}
+.duet-blob__content>*{display:block;width:100%;height:auto}
 
-  /* Paired with their counterparts on chat.html so they morph across the
-     navigation instead of cross-fading. */
-  .vt-wordmark { view-transition-name: vt-wordmark; }
-  .vt-meta     { view-transition-name: vt-meta; }
-  .vt-title    { view-transition-name: vt-title; }
+/* SiteHeader */
+.duet-header{container-type:inline-size}
+.duet-header__bar{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-5)}
+.duet-header__brand{font:600 1.75rem/1.2 var(--font-soft);letter-spacing:-.03em;color:inherit;text-decoration:none;margin-right:auto}
+.duet-header__links{display:flex;gap:var(--space-4);list-style:none;margin:0;padding:0}
+.duet-header__links a{display:flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}
+.duet-header__links a:hover,.duet-header__links a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+.duet-header__toggle{display:none}
+@container (max-width:940px){
+ .duet-header__bar{gap:var(--space-2)}
+ .duet-header__toggle{display:inline-grid;width:46px;height:46px}
+ .duet-header__links{display:none;order:9;flex-basis:100%;flex-direction:column;gap:0}
+ .duet-header__links[data-open=true]{display:flex}
+}
+@container (max-width:420px){.duet-header__links{order:7}.duet-header__bar>.duet-button{order:8;flex-basis:100%}}
 
-  html, body { margin: 0; padding: 0; background: var(--bg); }
-  body { -webkit-font-smoothing: antialiased; }
-  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .15s ease; }
-  a:hover { color: var(--accent); }
-  ::selection { background: var(--accent); color: var(--on-accent); }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-  /* Coordination diagram: horizontal on wide viewports, stacked on narrow.
-     Replaces the design's JS-driven layout switch with a plain media query. */
-  .dg-wide { display: block; }
-  .dg-narrow { display: none; }
-  @media (max-width: 759px) {
-    .dg-wide { display: none; }
-    .dg-narrow { display: block; }
-  }
-
-  /* Hero: intro text and portrait side by side on wide viewports,
-     portrait dropping below the text on narrow ones. */
-  .hero { display: flex; align-items: flex-start; gap: clamp(32px, 5vw, 72px); }
-  .hero-text { flex: 1 1 auto; min-width: 0; }
-  .hero-portrait { position: relative; flex: 0 0 auto; width: clamp(240px, 26vw, 360px); margin: 34px 18px 0 0; }
-
-  /* Portrait card: framed photo with a caption, two offset outlines and a
-     soft accent disc behind it, and a small location tag over the edge. */
-  .portrait-frame { position: relative; z-index: 1; padding: 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: 24px; box-shadow: var(--card-shadow); }
-  .portrait-frame img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 12%; border-radius: 16px; background: linear-gradient(180deg, var(--rule-soft), var(--bg)); filter: var(--portrait-filter); }
-  .portrait-caption { display: grid; gap: 3px; padding: 14px 4px 2px; }
-  .portrait-caption strong { font-size: 16px; font-weight: 600; letter-spacing: -0.012em; }
-  .portrait-caption span { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
-  .portrait-ring { position: absolute; inset: 0; border-radius: 28px; pointer-events: none; }
-  .portrait-ring--one { transform: translate(10px, -10px); border: 1px solid var(--rule-strong); }
-  .portrait-ring--two { transform: translate(18px, 16px); border: 1px solid var(--accent); opacity: .35; }
-  .portrait-accent { position: absolute; top: -22px; right: -22px; width: 150px; height: 150px; border-radius: 50%; background: var(--accent); opacity: .1; }
-  .portrait-note { position: absolute; z-index: 2; right: -18px; bottom: 76px; padding: 8px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--rule); box-shadow: var(--card-shadow); font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; line-height: 1.35; letter-spacing: .14em; text-transform: uppercase; text-align: center; color: var(--muted); }
-  .portrait-note b { display: block; font-weight: 500; color: var(--accent); }
-  @media (max-width: 899px) {
-    .hero { flex-direction: column; align-items: flex-start; }
-    .hero-portrait { width: clamp(220px, 68vw, 300px); margin-top: 8px; }
-  }
-
-  /* Hero key facts: stack and experience at a glance, label column beside
-     the value on wide viewports, stacked on narrow ones. */
-  .hero-facts { margin: clamp(26px, 3.5vw, 36px) 0 0; max-width: 68ch; display: grid; grid-template-columns: max-content 1fr; column-gap: 28px; }
-  .hero-facts dt, .hero-facts dd { margin: 0; padding: 9px 0; border-top: 1px solid var(--rule-soft); }
-  .hero-facts dt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; line-height: 2.1; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-  .hero-facts dd { font-size: 15px; line-height: 1.6; color: var(--ink-2); }
-  .hero-facts dd span { color: var(--rule-strong); padding: 0 .35em; }
-  @media (max-width: 599px) {
-    .hero-facts { grid-template-columns: 1fr; }
-    .hero-facts dt { padding-bottom: 0; }
-    .hero-facts dd { border-top: 0; padding-top: 2px; }
-  }
-
-  html { scroll-padding-top: 64px; }
-  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
-
-  /* Sticky site nav: wordmark, section links, theme toggle. The active
-     section's link is marked, and a hairline under the bar fills with
-     scroll progress. Links scroll sideways on narrow viewports. */
-  .site-nav { position: sticky; top: 0; z-index: 20; background: var(--bg); background: color-mix(in srgb, var(--bg) 90%, transparent); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
-  .site-nav-inner { display: flex; align-items: center; gap: 12px 28px; padding: 15px clamp(20px, 6vw, 96px); font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-  .site-nav-inner > .vt-wordmark { color: var(--ink); white-space: nowrap; }
-  .site-nav-links { display: flex; gap: 24px; margin-left: auto; overflow-x: auto; scrollbar-width: none; }
-  .site-nav-links::-webkit-scrollbar { display: none; }
-  .site-nav-links a { text-decoration: none; white-space: nowrap; padding: 3px 0; border-bottom: 1px solid transparent; transition: color .15s ease, border-color .15s ease; }
-  .site-nav-links a.is-active { color: var(--ink); border-bottom-color: var(--accent); }
-  .scroll-progress { position: absolute; left: 0; bottom: -1px; width: 100%; height: 2px; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); }
-  @media (max-width: 699px) {
-    .site-nav-inner { flex-wrap: wrap; padding-top: 12px; padding-bottom: 10px; }
-    .site-nav-inner > .theme-toggle { margin-left: auto; }
-    .site-nav-links { order: 3; width: 100%; margin-left: 0; gap: 20px; }
-  }
-
-  /* Hero status line and calls to action. */
-  .hero-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-bottom: clamp(18px, 3vw, 30px); font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-  .hero-status .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); display: inline-block; margin-right: 8px; vertical-align: 1px; }
-  .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-top: clamp(30px, 4vw, 44px); }
-  .btn { display: inline-flex; align-items: center; padding: 12px 18px; border: 1px solid var(--ink); border-radius: 2px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; transition: background-color .15s ease, border-color .15s ease, color .15s ease; }
-  .btn-primary { background: var(--ink); color: var(--bg); }
-  .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-  .btn-ghost:hover { border-color: var(--accent); }
-  .hero-actions .quiet { display: flex; gap: 22px; margin-left: 10px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
-
-  /* Section heading: number, title, one-line intro. */
-  .sec-head { display: grid; gap: 12px; margin-bottom: clamp(28px, 4vw, 46px); }
-  .sec-num { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
-  .sec-title { margin: 0; font-size: clamp(34px, 4.8vw, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; }
-  .sec-intro { margin: 0; max-width: 60ch; color: var(--muted); }
-
-  /* Dated entries (experience, education): when on the left, what on the
-     right, separated by hairlines. Stacks on narrow viewports. */
-  .entries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
-  .entry { display: grid; grid-template-columns: minmax(150px, 200px) 1fr; gap: 6px clamp(24px, 4vw, 56px); padding: clamp(22px, 3vw, 32px) 0; border-bottom: 1px solid var(--rule); }
-  .entry-when { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; line-height: 1.9; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-  .entry-when span { display: block; color: var(--faint); }
-  .entry-title { margin: 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.3; font-weight: 600; letter-spacing: -0.018em; }
-  .entry-org { margin: 3px 0 0; color: var(--muted); }
-  .points { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; max-width: 68ch; color: var(--ink-2); }
-  .points li { position: relative; padding-left: 24px; }
-  .points li::before { content: '\2014'; position: absolute; left: 0; color: var(--faint); }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px 0; margin-top: 14px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-  .tags span + span::before { content: '/'; color: var(--rule-strong); margin: 0 12px; }
-  @media (max-width: 699px) { .entry { grid-template-columns: 1fr; } }
-
-  /* Projects: short summary up front, the long write-up behind a toggle. */
-  .project { border-top: 1px solid var(--rule); padding: clamp(30px, 4.5vw, 52px) 0; }
-  .project:last-child { border-bottom: 1px solid var(--rule); }
-  .project-meta { display: flex; flex-wrap: wrap; gap: 6px 22px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-  .project h3 { margin: 16px 0 0; font-size: clamp(28px, 3.6vw, 44px); line-height: 1.04; font-weight: 800; letter-spacing: -0.035em; }
-  .project-sub { margin: 10px 0 0; max-width: 60ch; font-size: clamp(17px, 1.5vw, 19px); font-weight: 600; letter-spacing: -0.015em; }
-  .project-links { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; }
-  .more { margin-top: 18px; }
-  .more summary { display: inline-flex; gap: 10px; cursor: pointer; list-style: none; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-  .more summary::-webkit-details-marker { display: none; }
-  .more summary::after { content: '+'; }
-  .more[open] summary::after { content: '\2212'; }
-  .more summary:hover { color: var(--accent-strong); }
-
-  /* Contact details on the accent band. */
-  .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 22px 34px; margin: clamp(34px, 5vw, 58px) 0 0; padding-top: 22px; border-top: 1px solid var(--on-accent-rule); }
-  .contact-grid dt { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; opacity: .72; }
-  .contact-grid dd { margin: 6px 0 0; font-size: 17px; font-weight: 600; letter-spacing: -0.01em; overflow-wrap: anywhere; }
-  .contact-grid a { color: var(--on-accent); }
-
-  [data-reveal] { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
-  [data-reveal].is-visible { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) {
-    [data-reveal] { opacity: 1; transform: none; transition: none; }
-    ::view-transition-group(*),
-    ::view-transition-old(*),
-    ::view-transition-new(*) { animation: none !important; }
-  }
+@media (prefers-reduced-motion:reduce){
+ .duet *,.duet *::before,.duet *::after{transition:none!important}
+ .duet-tile:hover,.duet-tile:focus-within,.duet-media:hover,.duet-media:focus-within,.duet-icon-button:hover,.duet-media:hover .duet-media__picture>*{transform:none}
+}
+/* Page layout */
+*{min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--paper);overflow-x:clip}
+.first{margin-top:var(--gap-page);padding-top:var(--gap-box)!important}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--gap-gutter);align-items:center;margin-top:var(--space-6)}
+.portrait{display:block;width:100%;height:auto;overflow:visible}
+.lead{font-size:var(--text-lead);margin-top:var(--space-4)!important}
+.quiet{color:var(--ink-2);margin-top:var(--space-3)!important}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2);margin-top:var(--space-5)}
+.links{gap:var(--space-1) var(--space-5);margin-top:var(--space-4)}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--space-5) var(--gap-gutter)}
+.facts{margin:0}
+.facts div{display:grid;grid-template-columns:8em minmax(0,1fr);gap:var(--space-3);padding:var(--space-3) 0;border-top:1px solid var(--line)}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{color:var(--ink-3)}
+.facts dd{margin:0}
+.intro{margin-bottom:var(--space-7)!important}
+.project{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:var(--gap-gutter);align-items:center}
+.flip{grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.art{display:block;width:100%;height:auto}
+.prose{display:grid;gap:var(--space-3);color:var(--ink-2)}
+.lead+.prose{margin-top:var(--space-4)}
+.duet-mark--ring{margin-left:.14em}
+.big{font-size:var(--text-lead);color:var(--ink);gap:var(--space-4)}
+.desk{border-radius:var(--radius-card)}
+.duet-headline+.big{margin-top:var(--space-5)}
+.stack{font-size:16px;color:var(--ink-3);margin-top:var(--space-4)!important}
+.topology{margin:var(--space-7) 0 0;padding:var(--gap-box);border-radius:var(--radius-card);background:var(--surface)}
+.topology figcaption{margin-top:var(--space-5);font-size:16px;color:var(--ink-3)}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--space-4)}
+.node{display:grid;place-items:center;min-height:64px;padding:var(--space-1) var(--space-2);border:2px solid var(--ink);border-radius:var(--radius-media);background:var(--raised);text-align:center;line-height:1.3}
+.boss{grid-column:1/-1;background:var(--ink);color:var(--paper)}
+.state{grid-column:1/-1;background:var(--extra);color:var(--on-accent);border-color:var(--on-accent)}
+.flow i{display:block;width:16px;height:44px;margin:6px auto;background:var(--ink);-webkit-mask:var(--a) center/100% 100% no-repeat;mask:var(--a) center/100% 100% no-repeat}
+.down{--a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 44'%3E%3Cpath d='M8 2v39M2 35l6 6 6-6' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.both{--a:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 44'%3E%3Cpath d='M8 3v38M2 35l6 6 6-6M2 9l6-6 6 6' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.takeaways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-5) var(--gap-gutter);margin:var(--space-6) 0 0;padding:0;list-style:none;color:var(--ink-2)}
+.takeaways strong{display:block;margin-bottom:var(--space-1);color:var(--ink);font-weight:700;line-height:1.4}
+.contact{align-items:center}
+.contact .lead{margin-top:0!important}
+.address{margin-left:var(--space-1);color:var(--ink-2);user-select:all}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-1) var(--space-5);max-width:1200px;margin:auto;padding:var(--space-5) calc(var(--gap-page) + var(--gap-gutter));box-sizing:content-box;font-size:16px;color:var(--ink-3)}
+@media(max-width:820px){
+ .hero,.split,.project{grid-template-columns:minmax(0,1fr)}
+ .portrait{max-width:320px;margin:auto}
+ .intro{margin-bottom:var(--space-5)!important}
+ .takeaways{grid-template-columns:minmax(0,1fr)}
+ .project .art{max-width:400px}
+}
+@media(max-width:600px){
+ .facts div{grid-template-columns:minmax(0,1fr);gap:0}
+ /* Stages stack, and the shared state runs alongside them */
+ .flow{grid-template-columns:minmax(0,1fr) 40px 84px;gap:var(--space-2) 0}
+ .boss{grid-column:1/-1;margin-bottom:var(--space-1)}
+ .address{margin-left:0}
+ .stage{display:contents}
+ .stage .node{grid-column:1}
+ .stage .down{display:none}
+ .stage .both{grid-column:2;align-self:center;margin:auto;transform:rotate(-90deg);height:36px}
+ .state{grid-column:3;grid-row:2/6}
+}
+/* Experience and education entries */
+.entries{margin:0;padding:0;list-style:none}
+.entry{display:grid;grid-template-columns:13em minmax(0,1fr);gap:var(--space-2) var(--gap-gutter);padding:var(--space-5) 0;border-top:1px solid var(--line)}
+.entry:last-child{padding-bottom:0}
+.when{color:var(--ink-3)}
+.when span{display:block}
+.entry h3{margin:0;font:600 var(--text-lead)/1.3 var(--font-soft);letter-spacing:-.02em}
+.org{color:var(--ink-2)}
+.list{display:grid;gap:var(--space-1);max-width:66ch;margin:var(--space-3) 0 0;padding-left:1.2em;color:var(--ink-2)}
+.list li{text-wrap:pretty}
+.list li::marker{color:var(--line-control)}
+.entry .stack{margin-top:var(--space-3)!important}
+.headed{margin-bottom:var(--space-6)}
+.headed .quiet{margin-bottom:0!important}
+.duet-band .topology{background:var(--raised)}
+/* Expandable write-ups */
+.more{margin-top:var(--space-3)}
+.more summary{display:inline-flex;align-items:center;gap:14px;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px;list-style:none}
+.more summary::-webkit-details-marker{display:none}
+.more summary .duet-icon{width:18px;height:18px;transition:transform .2s ease-in-out}
+.more[open] summary .duet-icon{transform:rotate(180deg)}
+.more .prose{padding-top:var(--space-2)}
+@media(max-width:820px){.entry{grid-template-columns:minmax(0,1fr)}}
+/* Shared with chat.html: the name and page title morph between the pages. */
+@view-transition{navigation:auto}
+.duet-header__brand{view-transition-name:vt-wordmark}
+.vt-title{view-transition-name:vt-title}
+@media (prefers-reduced-motion:reduce){
+ ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
 </style>
 <script src="posthog-config.js"></script>
 <script src="analytics.js" defer></script>
 </head>
 <body>
-<div style="background:var(--bg);color:var(--ink);font-family:Inter,'Helvetica Neue',Helvetica,sans-serif;font-size:17px;line-height:1.6;letter-spacing:-0.002em">
+<div class="duet" id="top">
 
-  <nav class="site-nav" aria-label="Sections">
-    <div class="site-nav-inner">
-      <a class="vt-wordmark" href="#top" style="text-decoration:none">Kaustubh Trivedi</a>
-      <div class="site-nav-links">
-        <a href="#skills" data-track="nav_clicked" data-track-target="skills">Skills</a>
-        <a href="#experience" data-track="nav_clicked" data-track-target="experience">Experience</a>
-        <a href="#work" data-track="nav_clicked" data-track-target="work">Work</a>
-        <a href="#education" data-track="nav_clicked" data-track-target="education">Education</a>
-        <a href="#contact" data-track="nav_clicked" data-track-target="contact">Contact</a>
+<!-- Hero -->
+<div class="duet-band first" data-track-section="hero"><div class="duet-inner">
+  <header class="duet-header"><nav class="duet-header__bar" aria-label="Main">
+    <a class="duet-header__brand" href="#top">Kaustubh Trivedi</a>
+    <ul class="duet-header__links" id="links" data-open="false">
+      <li><a href="#skills" data-track="nav_clicked" data-track-target="skills">Skills</a></li>
+      <li><a href="#experience" data-track="nav_clicked" data-track-target="experience">Experience</a></li>
+      <li><a href="#work" data-track="nav_clicked" data-track-target="work">Work</a></li>
+      <li><a href="#education" data-track="nav_clicked" data-track-target="education">Education</a></li>
+      <li><a href="#about" data-track="nav_clicked" data-track-target="about">About</a></li>
+      <li><a href="#contact" data-track="nav_clicked" data-track-target="contact">Contact</a></li>
+    </ul>
+    <a class="duet-button duet-button--warm" href="Kaustubh_Trivedi_CV.pdf" data-track="resume_opened">See my resume</a>
+    <button type="button" class="duet-icon-button duet-header__toggle" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links"><svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </nav></header>
+  <div class="hero">
+    <svg class="portrait" viewBox="0 -8 220 214" role="img" aria-label="Portrait of Kaustubh Trivedi">
+      <defs><clipPath id="cut"><path d="M26 118C20 62 66 20 122 26s84 52 74 104-52 74-98 68S32 170 26 118Z"/><rect x="60" y="-20" width="106" height="112"/></clipPath></defs>
+      <path d="M26 118C20 62 66 20 122 26s84 52 74 104-52 74-98 68S32 170 26 118Z" style="fill:var(--play)"/>
+      <g fill="none" stroke-width="6" stroke-linecap="round"><path d="M12 82C4 106 5 134 17 158" style="stroke:var(--play)"/><path d="M196 34l10-12M206 50l14-5" style="stroke:var(--extra)"/></g>
+      <image href="portrait.webp?v=3" x="0" y="-20" width="194.4" height="243" clip-path="url(#cut)"/>
+    </svg>
+    <div>
+      <h1 class="duet-headline"><span class="duet-headline__plain">Hello, I'm </span><span class="duet-mark">Kaustubh</span> Trivedi</h1>
+      <p class="lead">Software engineer in Dublin. I build multi-agent systems and the infrastructure that keeps them running.</p>
+      <p class="quiet">Most of my work sits at the point where LLM pipelines stop being demos and start needing real engineering: durable state, model routing, failure recovery, and knowing when not to trust the model's output.</p>
+      <div class="row">
+        <a class="duet-button" href="#work">See my work</a>
+        <a class="duet-button duet-button--outline" href="mailto:kaus12tri@gmail.com" data-track="contact_clicked" data-track-target="email">Email me</a>
       </div>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Dark</button>
-    </div>
-    <div class="scroll-progress" aria-hidden="true"></div>
-  </nav>
-
-  <header id="top" data-track-section="hero" style="min-height:calc(100vh - 46px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,7vw,88px) clamp(20px,6vw,96px)">
-    <div class="hero" style="max-width:1120px">
-      <div class="hero-text">
-      <div data-reveal>
-        <div class="hero-status"><span class="vt-meta">Software Engineer — Dublin, IE</span><span><span class="dot"></span>Open to mid-level roles</span></div>
-        <h1 style="margin:0;font-size:clamp(52px,11.5vw,136px);line-height:0.92;font-weight:800;letter-spacing:-0.045em">Kaustubh<br>Trivedi</h1>
-      </div>
-      <p data-reveal style="transition-delay:.08s;margin:clamp(26px,4vw,40px) 0 0;max-width:34ch;font-size:clamp(19px,2.1vw,25px);line-height:1.35;font-weight:600;letter-spacing:-0.02em">Software engineer in Dublin. I build multi-agent systems and the infrastructure that keeps them running.</p>
-      <p data-reveal style="transition-delay:.16s;margin:22px 0 0;max-width:68ch;color:var(--ink-2)">Most of my work sits at the point where LLM pipelines stop being demos and start needing real engineering: durable state, model routing, failure recovery, and knowing when not to trust the model's output.</p>
-      <dl id="skills" class="hero-facts" data-reveal style="transition-delay:.2s">
-        <dt>Languages</dt><dd>Python<span>/</span>TypeScript<span>/</span>Java<span>/</span>Go</dd>
-        <dt>AI / LLM</dt><dd>Multi-agent systems<span>/</span>RAG<span>/</span>pgvector<span>/</span>Model routing<span>/</span>OpenRouter<span>/</span>Cohere</dd>
-        <dt>Backend</dt><dd>FastAPI<span>/</span>Spring Boot<span>/</span>Next.js<span>/</span>Postgres</dd>
-        <dt>Infra</dt><dd>Docker<span>/</span>Kubernetes<span>/</span>Caddy<span>/</span>Self-hosted homelab</dd>
-        <dt>Experience</dt><dd>~2 yrs commercial<span>/</span>LLM &amp; data science at Orcawise<span>/</span>MSc CS, TU Dublin</dd>
-        <dt>Open to</dt><dd>Mid-level roles<span>/</span>Dublin or remote in Ireland</dd>
-      </dl>
-      <div class="hero-actions" data-reveal style="transition-delay:.28s">
-        <a class="btn btn-primary" href="mailto:kaus12tri@gmail.com" data-track="contact_clicked" data-track-target="email">Get in touch</a>
-        <a class="btn btn-ghost" href="Kaustubh_Trivedi_CV.pdf" data-track="resume_opened">Resume</a>
-        <span class="quiet">
-          <a href="https://github.com/KaustubhTrivedi" data-track="contact_clicked" data-track-target="github" rel="me noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/kaustubhtrivedi777-software-engineer/" data-track="contact_clicked" data-track-target="linkedin" rel="me noopener">LinkedIn</a>
-        </span>
-      </div>
-      </div>
-      <div class="hero-portrait" data-reveal style="transition-delay:.12s">
-        <span class="portrait-accent" aria-hidden="true"></span>
-        <span class="portrait-ring portrait-ring--one" aria-hidden="true"></span>
-        <span class="portrait-ring portrait-ring--two" aria-hidden="true"></span>
-        <figure class="portrait-frame" style="margin:0">
-          <img src="portrait.webp?v=2" width="720" height="900" alt="Portrait of Kaustubh Trivedi" fetchpriority="high" decoding="async">
-          <figcaption class="portrait-caption"><strong>Kaustubh Trivedi</strong><span>Software Engineer</span></figcaption>
-        </figure>
-        <span class="portrait-note" aria-hidden="true">Based in<b>Dublin</b></span>
+      <div class="row links">
+        <a class="duet-arrow-link" href="https://github.com/KaustubhTrivedi" data-track="contact_clicked" data-track-target="github" rel="me noopener"><span>GitHub</span><svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+        <a class="duet-arrow-link" href="https://www.linkedin.com/in/kaustubhtrivedi777-software-engineer/" data-track="contact_clicked" data-track-target="linkedin" rel="me noopener"><span>LinkedIn</span><svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
       </div>
     </div>
+  </div>
+</div></div>
 
-  </header>
+<!-- Toolkit -->
+<section class="duet-section" id="skills" data-track-section="skills"><div class="duet-inner split">
+  <h2 class="duet-headline"><span class="duet-headline__plain">Here's what </span>I <span class="duet-mark duet-mark--wave">work with</span></h2>
+  <dl class="facts">
+    <div><dt>Languages</dt><dd>Python, TypeScript, Java, Go</dd></div>
+    <div><dt>AI / LLM</dt><dd>Multi-agent systems, RAG, pgvector, model routing, OpenRouter, Cohere</dd></div>
+    <div><dt>Backend</dt><dd>FastAPI, Spring Boot, Next.js, Postgres</dd></div>
+    <div><dt>Infra</dt><dd>Docker, Kubernetes, Caddy, self-hosted homelab</dd></div>
+    <div><dt>Experience</dt><dd>~2 yrs commercial, LLM &amp; data science at Orcawise, MSc CS from TU Dublin</dd></div>
+    <div><dt>Open to</dt><dd>Mid-level roles, Dublin or remote in Ireland</dd></div>
+  </dl>
+</div></section>
 
-  <main style="padding:0 clamp(20px,6vw,96px)">
+<!-- Experience -->
+<section class="duet-section" id="experience" data-track-section="experience" style="padding-top:0"><div class="duet-inner">
+  <div class="headed">
+    <h2 class="duet-headline"><span class="duet-headline__plain">Here's where </span>I've <span class="duet-mark">worked</span></h2>
+    <p class="lead">About two years of commercial work across Ireland and India, from payments and real estate platforms to production LLM systems.</p>
+  </div>
+  <ol class="entries">
+    <li class="entry">
+      <div class="when">Sept 2025 – June 2026<span>Dublin, IE</span></div>
+      <div><h3>Data Scientist Intern (Custom LLM Scientist)</h3><p class="org">Orcawise</p>
+      <ul class="list">
+        <li>Built an end-to-end RAG chatbot over 10,000+ documents with LangChain and a fine-tuned Gemma model, turning a manual healthcare task from hours into minutes.</li>
+        <li>Raised answer accuracy more than 20% over baseline by fine-tuning the model and tuning retrieval on Azure Machine Learning.</li>
+        <li>Rolled it out to several business teams under GDPR and HIPAA constraints, running the design sessions and writing the functional specs.</li>
+      </ul>
+      <p class="stack">Built with Python, LangChain, Gemma and Azure ML</p></div>
+    </li>
+    <li class="entry">
+      <div class="when">Nov 2022 – June 2023<span>India</span></div>
+      <div><h3>Full Stack Software Developer</h3><p class="org">Openspace Services</p>
+      <ul class="list">
+        <li>Built a real estate platform on Spring Boot microservices and a Next.js frontend, serving 5,000+ monthly users on a 50,000+ line codebase.</li>
+        <li>Made data retrieval 30% faster through PostgreSQL schema design and indexing.</li>
+        <li>Cut manual deployment effort by 40% with Docker and GitHub Actions pipelines across dev, UAT and production.</li>
+      </ul>
+      <p class="stack">Built with Java, Spring Boot, Next.js, PostgreSQL and Docker</p></div>
+    </li>
+    <li class="entry">
+      <div class="when">Mar 2022 – Sept 2022<span>Remote, India</span></div>
+      <div><h3>Software Engineering Intern</h3><p class="org">PPLWork</p>
+      <ul class="list">
+        <li>Built Spring Boot REST APIs for a payment processing framework handling 100K+ transactions a month.</li>
+        <li>Improved query performance by 20% and cut regressions by 30% with automated CI/CD and better test coverage.</li>
+      </ul>
+      <p class="stack">Built with Java, Spring Boot, PostgreSQL and MySQL</p></div>
+    </li>
+  </ol>
+</div></section>
 
-    <section id="experience" data-track-section="experience" style="max-width:1120px;margin:0 auto;padding:clamp(64px,9vw,120px) 0 0">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">01</span>
-        <h2 class="sec-title">Experience</h2>
-        <p class="sec-intro">About two years of commercial work across Ireland and India, from payments and real estate platforms to production LLM systems.</p>
+<!-- Work: Rendure -->
+<section class="duet-band" id="work"><div class="duet-inner">
+  <h2 class="duet-headline intro"><span class="duet-headline__plain">And here's what </span>I've <span class="duet-mark">built</span> with it</h2>
+  <article class="duet-panel project" data-track-section="rendure">
+    <div>
+      <h3 class="duet-tile__title">Rendure</h3>
+      <p class="lead">Multi-agent resume tailoring that refuses to invent experience. Open source.</p>
+      <ul class="list">
+        <li>A generation agent drafts the resume; a separate QA agent checks every claim against the source resume and rejects anything unsupported.</li>
+        <li>Next.js frontend, FastAPI and Celery backend, LangChain and OpenRouter across several model providers. Output is typeset RenderCV YAML.</li>
+        <li>Self-hosted on my homelab behind a reverse proxy.</li>
+      </ul>
+      <details class="more">
+        <summary data-track="project_details_opened" data-track-target="rendure">Read the full write-up<svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+        <div class="prose">
+        <p>Rendure takes a resume and a job description and produces typeset RenderCV YAML. The hard part is not generation, it is refusing to invent things. Language models will happily add a framework you have never touched if the job description mentions it.</p>
+        <p>So Rendure runs a two-stage Generation to QA pipeline. The generation agent produces a candidate resume; a separate QA agent audits every claim back to the source resume under strict grounding rules and rejects anything unsupported. Splitting these into two agents with opposing incentives works far better than one agent asked politely to be accurate.</p>
       </div>
-      <ol class="entries" data-reveal>
-        <li class="entry">
-          <div class="entry-when">Sept 2025 — Present<span>Dublin, IE</span></div>
-          <div>
-            <h3 class="entry-title">Data Scientist Intern (Custom LLM Scientist)</h3>
-            <p class="entry-org">Orcawise</p>
-            <ul class="points">
-              <li>Built an end-to-end RAG chatbot over 10,000+ documents with LangChain and a fine-tuned Gemma model, turning a manual healthcare task from hours into minutes.</li>
-              <li>Raised answer accuracy more than 20% over baseline by fine-tuning the model and tuning retrieval on Azure Machine Learning.</li>
-              <li>Rolled it out to several business teams under GDPR and HIPAA constraints, running the design sessions and writing the functional specs.</li>
-            </ul>
-            <div class="tags"><span>Python</span><span>LangChain</span><span>Gemma</span><span>Azure ML</span><span>RAG</span></div>
-          </div>
-        </li>
-        <li class="entry">
-          <div class="entry-when">Nov 2022 — June 2023<span>India</span></div>
-          <div>
-            <h3 class="entry-title">Full Stack Software Developer</h3>
-            <p class="entry-org">Openspace Services</p>
-            <ul class="points">
-              <li>Built a real estate platform on Spring Boot microservices and a Next.js frontend, serving 5,000+ monthly users on a 50,000+ line codebase.</li>
-              <li>Made data retrieval 30% faster through PostgreSQL schema design and indexing.</li>
-              <li>Cut manual deployment effort by 40% with Docker and GitHub Actions pipelines across dev, UAT and production.</li>
-            </ul>
-            <div class="tags"><span>Java</span><span>Spring Boot</span><span>Next.js</span><span>PostgreSQL</span><span>Docker</span></div>
-          </div>
-        </li>
-        <li class="entry">
-          <div class="entry-when">Mar 2022 — Sept 2022<span>Remote, India</span></div>
-          <div>
-            <h3 class="entry-title">Software Engineering Intern</h3>
-            <p class="entry-org">PPLWork</p>
-            <ul class="points">
-              <li>Built Spring Boot REST APIs for a payment processing framework handling 100K+ transactions a month.</li>
-              <li>Improved query performance by 20% and cut regressions by 30% with automated CI/CD and better test coverage.</li>
-            </ul>
-            <div class="tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>MySQL</span></div>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section id="work" style="max-width:1120px;margin:0 auto;padding:clamp(64px,9vw,120px) 0 0">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">02</span>
-        <h2 class="sec-title">Selected work</h2>
-        <p class="sec-intro">Side projects where I work out how agent systems behave once they run for real. Each has a short summary; the full write-up is one click away.</p>
+      </details>
+      <p class="stack">Built with Next.js, FastAPI, Celery, LangChain and RenderCV</p>
+      <div class="row">
+        <a class="duet-button" href="https://rendure.kaustubhsstuff.com/#run" data-track="project_link_clicked" data-track-target="live" rel="noopener">Try it live</a>
+        <a class="duet-button duet-button--outline" href="https://github.com/KaustubhTrivedi/rendure-v2" data-track="project_link_clicked" data-track-target="source" rel="noopener">Read the source</a>
       </div>
-
-      <article class="project" data-track-section="rendure" data-reveal>
-        <div class="project-meta"><span>Project 01</span><span>Open source</span><span>2026 — Present</span></div>
-        <h3>Rendure</h3>
-        <p class="project-sub">Multi-agent resume tailoring that refuses to invent experience.</p>
-        <ul class="points">
-          <li>A generation agent drafts the resume; a separate QA agent checks every claim against the source resume and rejects anything unsupported.</li>
-          <li>Next.js frontend, FastAPI and Celery backend, LangChain and OpenRouter across several model providers. Output is typeset RenderCV YAML.</li>
-          <li>Self-hosted on my homelab behind a reverse proxy.</li>
-        </ul>
-        <div class="tags"><span>Next.js</span><span>FastAPI</span><span>Celery</span><span>LangChain</span><span>RenderCV</span></div>
-        <details class="more">
-          <summary data-track="project_details_opened" data-track-target="rendure">Full write-up</summary>
-          <p style="margin:22px 0 0;max-width:68ch;color:var(--ink-2);text-wrap:pretty">Rendure takes a resume and a job description and produces typeset RenderCV YAML. The hard part is not generation, it is refusing to invent things. Language models will happily add a framework you have never touched if the job description mentions it. So Rendure runs a two-stage Generation to QA pipeline. The generation agent produces a candidate resume; a separate QA agent audits every claim back to the source resume under strict grounding rules and rejects anything unsupported. Splitting these into two agents with opposing incentives works far better than one agent asked politely to be accurate.</p>
-        </details>
-        <div class="project-links">
-          <a href="https://rendure.kaustubhsstuff.com/#run" data-track="project_link_clicked" data-track-target="live" rel="noopener">Live</a>
-          <a href="https://github.com/KaustubhTrivedi/rendure-v2" data-track="project_link_clicked" data-track-target="source" rel="noopener">Source</a>
-        </div>
-      </article>
-
-      <article class="project" data-track-section="orchestration" data-reveal>
-        <div class="project-meta"><span>Project 02</span><span>Self-hosted</span></div>
-        <h3>Agent orchestration platform</h3>
-        <p class="project-sub">Long-running multi-agent pipelines coordinated through Postgres.</p>
-        <ul class="points">
-          <li>Agents never message each other. They coordinate through a Postgres state machine and cron, so a crashed agent resumes from durable state instead of losing the run.</li>
-          <li>Each stage is routed to the cheapest model that can do it: small models for extraction, larger ones for reasoning.</li>
-          <li>Every output carries typed provenance; anything unverifiable is labelled as inferred, not asserted.</li>
-        </ul>
-        <div class="tags"><span>Postgres</span><span>TypeScript</span><span>Python</span><span>OpenRouter</span></div>
-        <details class="more">
-          <summary data-track="project_details_opened" data-track-target="orchestration">Full write-up and diagram</summary>
-          <p style="margin:22px 0 0;max-width:68ch;color:var(--ink-2);text-wrap:pretty">A set of specialised agents that run continuously and hand work down a chain, each stage enriching a shared record. Built to answer a question I kept hitting: how do you run agents for weeks rather than minutes? The answer turned out to be avoiding agent-to-agent chat entirely. Agents coordinate through a Postgres state machine and cron scheduling, not by talking to each other. Every transition is a durable row, so a crashed agent resumes from state rather than losing the run.</p>
-
-        <figure style="margin:clamp(32px,4.5vw,52px) 0 0;padding:clamp(20px,3vw,34px) 0;border-top:1px solid var(--rule-soft);border-bottom:1px solid var(--rule-soft)">
-          <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin-bottom:clamp(16px,2.5vw,26px)">Fig. 02.1 — Coordination topology</div>
-
-          <div class="dg-wide">
-            <svg viewBox="0 0 1000 362" width="100%" role="img" aria-label="Cron supervisor dispatches four pipeline stages — discovery, opportunity intel, people research, dispatch — which read from and write to a shared Postgres state node." style="display:block;font-family:'JetBrains Mono',ui-monospace,monospace">
-              <defs>
-                <marker id="ahd" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0.5,0.5 L8.5,4.5 L0.5,8.5 z" style="fill:var(--ink)"></path></marker>
-                <marker id="ahda" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0.5,0.5 L8.5,4.5 L0.5,8.5 z" style="fill:var(--accent)"></path></marker>
-              </defs>
-              <g stroke-width="1" fill="none" style="stroke:var(--ink)">
-                <rect x="380" y="8" width="240" height="46"></rect>
-                <rect x="20" y="140" width="210" height="50"></rect>
-                <rect x="270" y="140" width="210" height="50"></rect>
-                <rect x="520" y="140" width="210" height="50"></rect>
-                <rect x="770" y="140" width="210" height="50"></rect>
-              </g>
-              <rect x="300" y="300" width="400" height="50" style="fill:var(--accent);stroke:var(--accent)"></rect>
-              <g stroke-width="1" fill="none" marker-end="url(#ahd)" style="stroke:var(--ink)">
-                <path d="M500,54 V100 H125 V136"></path>
-                <path d="M500,54 V100 H375 V136"></path>
-                <path d="M500,54 V100 H625 V136"></path>
-                <path d="M500,54 V100 H875 V136"></path>
-                <path d="M230,165 H262"></path>
-                <path d="M480,165 H512"></path>
-                <path d="M730,165 H762"></path>
-              </g>
-              <g stroke-width="1" fill="none" marker-end="url(#ahda)" marker-start="url(#ahda)" style="stroke:var(--accent)">
-                <path d="M125,194 V250 H340 V296"></path>
-                <path d="M375,194 V250 H440 V296"></path>
-                <path d="M625,194 V250 H560 V296"></path>
-                <path d="M875,194 V250 H660 V296"></path>
-              </g>
-              <g font-size="13" letter-spacing="1.6" text-anchor="middle" style="fill:var(--ink)">
-                <text x="500" y="36">CRON / SUPERVISOR</text>
-                <text x="125" y="170">DISCOVERY</text>
-                <text x="375" y="170">OPPORTUNITY INTEL</text>
-                <text x="625" y="170">PEOPLE RESEARCH</text>
-                <text x="875" y="170">DISPATCH</text>
-              </g>
-              <text x="500" y="330" font-size="13" letter-spacing="1.6" text-anchor="middle" style="fill:var(--on-accent)">POSTGRES STATE</text>
-            </svg>
-          </div>
-
-          <div class="dg-narrow">
-            <svg viewBox="0 0 340 450" width="100%" role="img" aria-label="Cron supervisor dispatches four pipeline stages in sequence — discovery, opportunity intel, people research, dispatch — each reading from and writing to a shared Postgres state node." style="display:block;font-family:'JetBrains Mono',ui-monospace,monospace">
-              <defs>
-                <marker id="ahm" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,0.5 L8.5,4.5 L0.5,8.5 z" style="fill:var(--ink)"></path></marker>
-                <marker id="ahma" viewBox="0 0 9 9" refX="8" refY="4.5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0.5,0.5 L8.5,4.5 L0.5,8.5 z" style="fill:var(--accent)"></path></marker>
-              </defs>
-              <g stroke-width="1" fill="none" style="stroke:var(--ink)">
-                <rect x="56" y="6" width="278" height="40"></rect>
-                <rect x="56" y="86" width="278" height="40"></rect>
-                <rect x="56" y="160" width="278" height="40"></rect>
-                <rect x="56" y="234" width="278" height="40"></rect>
-                <rect x="56" y="308" width="278" height="40"></rect>
-              </g>
-              <rect x="56" y="392" width="278" height="44" style="fill:var(--accent);stroke:var(--accent)"></rect>
-              <g stroke-width="1" fill="none" marker-end="url(#ahm)" style="stroke:var(--ink)">
-                <path d="M195,46 V82"></path>
-                <path d="M195,126 V156"></path>
-                <path d="M195,200 V230"></path>
-                <path d="M195,274 V304"></path>
-              </g>
-              <g stroke-width="1" fill="none" style="stroke:var(--accent)">
-                <path d="M18,414 H52" marker-end="url(#ahma)" marker-start="url(#ahma)"></path>
-                <path d="M18,106 V414"></path>
-                <path d="M18,106 H52" marker-end="url(#ahma)" marker-start="url(#ahma)"></path>
-                <path d="M18,180 H52" marker-end="url(#ahma)" marker-start="url(#ahma)"></path>
-                <path d="M18,254 H52" marker-end="url(#ahma)" marker-start="url(#ahma)"></path>
-                <path d="M18,328 H52" marker-end="url(#ahma)" marker-start="url(#ahma)"></path>
-              </g>
-              <g font-size="12" letter-spacing="1.2" style="fill:var(--ink)">
-                <text x="70" y="31">CRON / SUPERVISOR</text>
-                <text x="70" y="111">DISCOVERY</text>
-                <text x="70" y="185">OPPORTUNITY INTEL</text>
-                <text x="70" y="259">PEOPLE RESEARCH</text>
-                <text x="70" y="333">DISPATCH</text>
-              </g>
-              <text x="70" y="419" font-size="12" letter-spacing="1.2" style="fill:var(--on-accent)">POSTGRES STATE</text>
-            </svg>
-          </div>
-
-          <figcaption style="margin-top:clamp(16px,2.5vw,24px);font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;line-height:1.6;letter-spacing:.04em;color:var(--muted)">Agents coordinate through durable state, not through each other.</figcaption>
-        </figure>
-
-        <ul style="list-style:none;margin:clamp(28px,4vw,40px) 0 0;padding:0;display:flex;flex-direction:column;gap:18px;max-width:68ch">
-          <li style="display:flex;gap:14px;color:var(--ink-2)"><span style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;line-height:2.1;color:var(--accent)">01</span><span><strong style="font-weight:600;color:var(--ink)">Model routing by stage.</strong> Structured extraction runs on cheap fast models; reasoning-heavy stages route to larger ones.</span></li>
-          <li style="display:flex;gap:14px;color:var(--ink-2)"><span style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;line-height:2.1;color:var(--accent)">02</span><span><strong style="font-weight:600;color:var(--ink)">Supervisor loops over fixed schedules.</strong> A heartbeat process watches agent health and escalates to a human only when something needs it.</span></li>
-          <li style="display:flex;gap:14px;color:var(--ink-2)"><span style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11.5px;line-height:2.1;color:var(--accent)">03</span><span><strong style="font-weight:600;color:var(--ink)">Evidence requirements.</strong> Every agent output carries typed provenance, and unverifiable claims are labelled as inferred rather than asserted.</span></li>
-        </ul>
-        </details>
-      </article>
-
-      <article class="project" data-track-section="personal-rag" data-reveal>
-        <div class="project-meta"><span>Project 03</span><span>Homelab</span></div>
-        <h3>Personal RAG</h3>
-        <p class="project-sub">Ask questions of years of my own notes, from Telegram or this site.</p>
-        <ul class="points">
-          <li>Retrieval over Obsidian notes and development docs, built on R2R with pgvector and Cohere embeddings and reranking.</li>
-          <li>Reranking mattered more than the embedding model; raw vector search kept surfacing plausible but wrong chunks.</li>
-          <li>Runs on my homelab with Obsidian LiveSync over CouchDB, behind Caddy.</li>
-        </ul>
-        <div class="tags"><span>R2R</span><span>pgvector</span><span>Cohere</span><span>CouchDB</span><span>Caddy</span></div>
-        <div class="project-links">
-          <a class="vt-title" href="/chat" data-track="project_link_clicked" data-track-target="chat">Ask it something</a>
-        </div>
-      </article>
-
-      <article class="project" data-track-section="magpie" data-reveal>
-        <div class="project-meta"><span>Project 04</span><span>MSc final project</span><span>Sept — Dec 2024</span></div>
-        <h3>Magpie</h3>
-        <p class="project-sub">A geospatial web app mapping public amenities.</p>
-        <ul class="points">
-          <li>Led the frontend in Next.js, React and TypeScript against Go REST APIs, handling 58,000+ spatial data points.</li>
-          <li>PostGIS spatial queries for accuracy and map responsiveness; built to WCAG accessibility standards.</li>
-        </ul>
-        <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Go</span><span>PostGIS</span></div>
-      </article>
-    </section>
-
-    <section id="education" data-track-section="education" style="max-width:1120px;margin:0 auto;padding:clamp(64px,9vw,120px) 0">
-      <div class="sec-head" data-reveal>
-        <span class="sec-num">03</span>
-        <h2 class="sec-title">Education</h2>
-        <p class="sec-intro">Degrees, certifications, and what I build outside work.</p>
-      </div>
-      <ol class="entries" data-reveal>
-        <li class="entry">
-          <div class="entry-when">Sept 2023 — Mar 2025<span>Dublin, IE</span></div>
-          <div>
-            <h3 class="entry-title">MSc in Computer Science (Advanced Software Development)</h3>
-            <p class="entry-org">Technological University Dublin · Second-Class Honours (2:1)</p>
-          </div>
-        </li>
-        <li class="entry">
-          <div class="entry-when">Sept 2019 — June 2022<span>Pune, India</span></div>
-          <div>
-            <h3 class="entry-title">BE in Information Technology</h3>
-            <p class="entry-org">University of Pune · CGPA 8.86/10</p>
-          </div>
-        </li>
-        <li class="entry">
-          <div class="entry-when">Certifications</div>
-          <div>
-            <ul class="points" style="margin-top:0">
-              <li>AI Fluency: Framework &amp; Foundations · Anthropic</li>
-              <li>Claude 101 · Anthropic</li>
-              <li>Claude Code in Action · Anthropic</li>
-              <li>The Complete Agentic AI Engineering Course · Udemy (in progress)</li>
-            </ul>
-          </div>
-        </li>
-        <li class="entry">
-          <div class="entry-when">Outside work</div>
-          <div>
-            <p style="margin:0;max-width:68ch;color:var(--ink-2)">I run a homelab and write about self-hosting and agent tooling as <span style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:14.5px;color:var(--ink)">rackgremlin</span>.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-  </main>
-
-  <section id="contact" data-track-section="contact" style="background:var(--accent);color:var(--on-accent);padding:clamp(64px,10vw,130px) clamp(20px,6vw,96px)">
-    <div style="max-width:1120px;margin:0 auto">
-      <div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.72">04 — Contact</div>
-      <p style="margin:clamp(26px,4vw,44px) 0 0;max-width:30ch;font-size:clamp(30px,5vw,64px);line-height:1.04;font-weight:800;letter-spacing:-0.04em">Open to permanent mid-level engineering roles in Dublin or remote within Ireland.</p>
-      <dl class="contact-grid">
-        <div><dt>Email</dt><dd><a href="mailto:kaus12tri@gmail.com" data-track="contact_clicked" data-track-target="email">kaus12tri@gmail.com</a></dd></div>
-        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/kaustubhtrivedi777-software-engineer/" data-track="contact_clicked" data-track-target="linkedin" rel="me noopener">kaustubhtrivedi777</a></dd></div>
-        <div><dt>GitHub</dt><dd><a href="https://github.com/KaustubhTrivedi" data-track="contact_clicked" data-track-target="github" rel="me noopener">KaustubhTrivedi</a></dd></div>
-        <div><dt>Resume</dt><dd><a href="Kaustubh_Trivedi_CV.pdf" data-track="resume_opened">Download PDF</a></dd></div>
-      </dl>
     </div>
-  </section>
+    <svg class="art" viewBox="0 0 360 400" role="img" aria-label="A resume being checked line by line: supported claims are ticked and one unsupported claim is struck out">
+      <rect width="360" height="400" rx="16" style="fill:var(--action)"/>
+      <g style="stroke:var(--on-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <rect x="52" y="44" width="256" height="312" rx="14" style="fill:var(--paper)"/>
+        <circle cx="96" cy="90" r="18" style="fill:var(--action)"/><path d="M130 82h92M130 99h58"/><path d="M78 130h204" stroke-width="2"/>
+        <path d="M78 164h134M78 208h112M78 296h100M78 326h64" stroke-width="7"/>
+        <path d="M78 252h140" stroke-width="7" style="stroke:var(--line-control)"/><path d="M70 262l20-20 8 20 20-20 8 20 20-20 8 20 20-20 8 20 20-20 8 20 18-18"/>
+        <g><circle cx="262" cy="164" r="15" style="fill:var(--action)"/><path d="M255 165l5 5 9-11"/><circle cx="262" cy="208" r="15" style="fill:var(--action)"/><path d="M255 209l5 5 9-11"/><circle cx="262" cy="252" r="15" style="fill:var(--on-accent)"/><path d="M256.500 246.500l11 11M267.500 246.500l-11 11" style="stroke:var(--paper)"/><circle cx="262" cy="296" r="15" style="fill:var(--action)"/><path d="M255 297l5 5 9-11"/></g>
+      </g>
+    </svg>
+  </article>
+</div></section>
 
-  <footer style="padding:0 clamp(20px,6vw,96px) clamp(34px,5vw,54px)">
-    <div style="max-width:1120px;margin:0 auto;border-top:1px solid var(--rule);padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)">
-      <span>Kaustubh Trivedi</span>
-      <span>Dublin, IE</span>
+<!-- Work: orchestration -->
+<section class="duet-section"><article class="duet-inner" data-track-section="orchestration">
+  <div class="split">
+    <div>
+      <h3 class="duet-tile__title">Agent orchestration platform</h3>
+      <p class="lead">Long-running multi-agent pipelines coordinated through Postgres.</p>
+      <p class="stack">Built with Postgres, TypeScript, Python and OpenRouter, self-hosted</p>
     </div>
-  </footer>
+    <div><ul class="list">
+        <li>Agents never message each other. They coordinate through a Postgres state machine and cron, so a crashed agent resumes from durable state instead of losing the run.</li>
+        <li>Each stage is routed to the cheapest model that can do it: small models for extraction, larger ones for reasoning.</li>
+        <li>Every output carries typed provenance; anything unverifiable is labelled as inferred, not asserted.</li>
+      </ul></div>
+  </div>
+  <figure class="topology">
+    <div class="flow" role="img" aria-label="A cron supervisor dispatches four pipeline stages: discovery, opportunity intel, people research and dispatch. Each one reads from and writes to a shared Postgres state.">
+      <div class="node boss">Cron / supervisor</div>
+      <div class="stage"><i class="down"></i><div class="node">Discovery</div><i class="both"></i></div>
+      <div class="stage"><i class="down"></i><div class="node">Opportunity intel</div><i class="both"></i></div>
+      <div class="stage"><i class="down"></i><div class="node">People research</div><i class="both"></i></div>
+      <div class="stage"><i class="down"></i><div class="node">Dispatch</div><i class="both"></i></div>
+      <div class="node state">Postgres state</div>
+    </div>
+    <figcaption>Agents coordinate through durable state, not through each other.</figcaption>
+  </figure>
+  <details class="more">
+        <summary data-track="project_details_opened" data-track-target="orchestration">Read the full write-up<svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
+        <div class="prose">
+      <p>A set of specialised agents that run continuously and hand work down a chain, each stage enriching a shared record. Built to answer a question I kept hitting: how do you run agents for weeks rather than minutes?</p>
+      <p>The answer turned out to be avoiding agent-to-agent chat entirely. Agents coordinate through a Postgres state machine and cron scheduling, not by talking to each other. Every transition is a durable row, so a crashed agent resumes from state rather than losing the run.</p>
+    </div>
+        <ul class="takeaways">
+    <li><strong>Model routing by stage.</strong> Structured extraction runs on cheap fast models; reasoning-heavy stages route to larger ones.</li>
+    <li><strong>Supervisor loops over fixed schedules.</strong> A heartbeat process watches agent health and escalates to a human only when something needs it.</li>
+    <li><strong>Evidence requirements.</strong> Every agent output carries typed provenance, and unverifiable claims are labelled as inferred rather than asserted.</li>
+  </ul>
+      </details>
+</article></section>
+
+<!-- Work: RAG -->
+<section class="duet-band"><article class="duet-inner project flip" data-track-section="personal-rag">
+  <svg class="art" viewBox="0 0 400 340" role="img" aria-label="A stack of notes with a chat question and an answer drawn from them">
+    <rect width="400" height="340" rx="16" style="fill:var(--extra)"/>
+    <g style="stroke:var(--on-accent);fill:var(--paper)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="70" y="52" width="150" height="196" rx="12" transform="rotate(-9 145 150)"/><rect x="82" y="56" width="150" height="196" rx="12" transform="rotate(-2 157 154)"/>
+      <g transform="rotate(5 170 160)"><rect x="96" y="62" width="150" height="196" rx="12"/><path d="M116 92h64" stroke-width="7"/><path d="M116 118h108M116 138h92M116 158h102"/></g>
+      <path d="M214 84h106a18 18 0 0 1 18 18v28a18 18 0 0 1-18 18v20l-22-20h-84a18 18 0 0 1-18-18v-28a18 18 0 0 1 18-18Z" style="fill:var(--on-accent)"/><path d="M222 107h88M222 125h54" style="stroke:var(--paper)"/>
+      <path d="M150 192h132a18 18 0 0 1 18 18v52a18 18 0 0 1-18 18H172l-22 20v-20a18 18 0 0 1-18-18v-52a18 18 0 0 1 18-18Z"/><path d="M156 217h118M156 236h100M156 255h66"/>
+    </g>
+  </svg>
+  <div>
+    <h3 class="duet-tile__title">Personal RAG</h3>
+    <p class="lead">Ask questions of years of my own notes, from Telegram or this site.</p>
+    <ul class="list">
+        <li>Retrieval over Obsidian notes and development docs, built on R2R with pgvector and Cohere embeddings and reranking.</li>
+        <li>Reranking mattered more than the embedding model; raw vector search kept surfacing plausible but wrong chunks.</li>
+        <li>Runs on my homelab with Obsidian LiveSync over CouchDB, behind Caddy.</li>
+      </ul>
+    <p class="stack">Built with R2R, pgvector, Cohere, CouchDB and Caddy</p>
+    <div class="row"><a class="duet-button" href="/chat" data-track="project_link_clicked" data-track-target="chat"><span class="vt-title">Ask it something</span></a></div>
+  </div>
+</article></section>
+
+<!-- Work: Magpie -->
+<section class="duet-section"><article class="duet-inner project" data-track-section="magpie">
+  <div>
+    <h3 class="duet-tile__title">Magpie</h3>
+    <p class="lead">A geospatial web app mapping public amenities. MSc final project, Sept – Dec 2024.</p>
+    <ul class="list">
+        <li>Led the frontend in Next.js, React and TypeScript against Go REST APIs, handling 58,000+ spatial data points.</li>
+        <li>PostGIS spatial queries for accuracy and map responsiveness; built to WCAG accessibility standards.</li>
+      </ul>
+    <p class="stack">Built with Next.js, TypeScript, Go and PostGIS</p>
+  </div>
+  <svg class="art" viewBox="0 0 400 340" role="img" aria-label="A street map with a river and pins marking public amenities">
+    <defs><clipPath id="map"><rect x="48" y="44" width="304" height="252" rx="14"/></clipPath></defs>
+    <rect width="400" height="340" rx="16" style="fill:var(--warm)"/>
+    <g style="stroke:var(--on-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="48" y="44" width="304" height="252" rx="14" style="fill:var(--paper)"/>
+      <g clip-path="url(#map)">
+        <path d="M30 206C100 176 148 222 214 196S318 150 372 172" stroke-width="34" style="stroke:var(--extra)"/>
+        <path d="M118 30v280M262 30v280M30 112h340M30 258h340" style="stroke:var(--line-control)"/>
+        <rect x="136" y="60" width="62" height="36" rx="8" style="fill:var(--action);stroke:none"/><rect x="280" y="226" width="54" height="16" rx="8" style="fill:var(--action);stroke:none"/>
+      </g>
+      <rect x="48" y="44" width="304" height="252" rx="14"/>
+      <g style="fill:var(--play)"><path d="M190 166c-24-28-34-42-34-58a34 34 0 0 1 68 0c0 16-10 30-34 58Z"/><path d="M300 142c-15-18-22-27-22-38a22 22 0 0 1 44 0c0 11-7 20-22 38Z"/><path d="M88 262c-15-18-22-27-22-38a22 22 0 0 1 44 0c0 11-7 20-22 38Z"/><path d="M234 284c-15-18-22-27-22-38a22 22 0 0 1 44 0c0 11-7 20-22 38Z"/></g>
+      <g style="fill:var(--paper)"><circle cx="190" cy="108" r="11"/><circle cx="300" cy="104" r="7"/><circle cx="88" cy="224" r="7"/><circle cx="234" cy="246" r="7"/></g>
+    </g>
+  </svg>
+</article></section>
+
+<!-- Education -->
+<section class="duet-band" id="education" data-track-section="education"><div class="duet-inner">
+  <div class="headed"><h2 class="duet-headline"><span class="duet-headline__plain">And here's where </span>I <span class="duet-mark duet-mark--wave">studied</span></h2></div>
+  <ol class="entries">
+    <li class="entry">
+      <div class="when">Sept 2023 – Mar 2025<span>Dublin, IE</span></div>
+      <div><h3>MSc in Computer Science (Advanced Software Development)</h3><p class="org">Technological University Dublin, Second-Class Honours (2:1)</p></div>
+    </li>
+    <li class="entry">
+      <div class="when">Sept 2019 – June 2022<span>Pune, India</span></div>
+      <div><h3>BE in Information Technology</h3><p class="org">University of Pune, CGPA 8.86/10</p></div>
+    </li>
+    <li class="entry">
+      <div class="when">Certifications</div>
+      <ul class="list" style="margin-top:0">
+        <li>AI Fluency: Framework &amp; Foundations, Anthropic</li>
+        <li>Claude 101, Anthropic</li>
+        <li>Claude Code in Action, Anthropic</li>
+        <li>The Complete Agentic AI Engineering Course, Udemy (in progress)</li>
+      </ul>
+    </li>
+  </ol>
+</div></section>
+
+<!-- About -->
+<section class="duet-section" id="about" data-track-section="about"><div class="duet-inner project flip">
+  <img class="art desk" src="desk.webp" width="1080" height="1080" loading="lazy" alt="Cartoon of Kaustubh at his desk with a mug of chai and a laptop covered in developer stickers, with a rainy Dublin and the Samuel Beckett Bridge outside the window">
+  <div>
+  <h2 class="duet-headline"><span class="duet-headline__plain">A little more </span>about <span class="duet-mark duet-mark--ring">me</span></h2>
+  <div class="prose big">
+    <p>Full stack engineer, roughly two years commercial experience across Ireland and India. MSc in Computer Science from TU Dublin.</p>
+    <p>Most recently I did LLM and data science work at Orcawise in Dublin. Before that I built a production real estate platform and payment processing infrastructure.</p>
+    <p>I run a homelab and write about self-hosting and agent tooling as rackgremlin. Comfortable in Java/Spring Boot, Python/FastAPI, TypeScript/Next.js, Go, Postgres, Docker and Kubernetes.</p>
+  </div>
 </div>
+</div></section>
 
-<script>
-  /* Theme toggle. The stored choice wins; with nothing stored the page
-     follows the OS preference and the label tracks it live. */
-  (function () {
-    var root   = document.documentElement;
-    var btn    = document.querySelector('[data-theme-toggle]');
-    var meta   = document.querySelector('meta[name="theme-color"]');
-    var system = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+<!-- Contact -->
+<section class="duet-band" id="contact" data-track-section="contact"><div class="duet-inner"><div class="duet-panel split contact">
+  <h2 class="duet-headline"><span class="duet-headline__plain">Shall we </span>work <span class="duet-mark">together?</span></h2>
+  <div>
+    <p class="lead">Open to permanent mid-level engineering roles in Dublin or remote within Ireland.</p>
+    <div class="row"><a class="duet-button" href="mailto:kaus12tri@gmail.com" data-track="contact_clicked" data-track-target="email">Email me</a><span class="address">kaus12tri@gmail.com</span></div>
+    <div class="row links">
+      <a class="duet-arrow-link" href="https://github.com/KaustubhTrivedi" data-track="contact_clicked" data-track-target="github" rel="me noopener"><span>GitHub</span><svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+      <a class="duet-arrow-link" href="https://www.linkedin.com/in/kaustubhtrivedi777-software-engineer/" data-track="contact_clicked" data-track-target="linkedin" rel="me noopener"><span>LinkedIn</span><svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+      <a class="duet-arrow-link" href="Kaustubh_Trivedi_CV.pdf" data-track="resume_opened"><span>Resume</span><svg class="duet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</div></div></section>
 
-    function current() {
-      var set = root.getAttribute('data-theme');
-      if (set) return set;
-      return system && system.matches ? 'dark' : 'light';
-    }
-
-    function sync() {
-      var dark = current() === 'dark';
-      if (meta) meta.setAttribute('content', dark ? '#101113' : '#F7F6F2');
-      if (!btn) return;
-      btn.textContent = dark ? 'Light' : 'Dark';
-      btn.setAttribute('aria-pressed', String(dark));
-      btn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-    }
-
-    if (btn) {
-      btn.addEventListener('click', function () {
-        var next = current() === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        try { localStorage.setItem('theme', next); } catch (e) {}
-        sync();
-      });
-    }
-    if (system && system.addEventListener) {
-      system.addEventListener('change', function () {
-        if (!root.getAttribute('data-theme')) sync();
-      });
-    }
-    sync();
-  })();
-</script>
-
-<script>
-  /* Sticky nav: scroll progress bar and the active section link. A section
-     is active once its top passes 35% of the way down the viewport. */
-  (function () {
-    var bar = document.querySelector('.scroll-progress');
-    var links = Array.prototype.slice.call(document.querySelectorAll('.site-nav-links a'));
-    var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
-    var strip = document.querySelector('.site-nav-links');
-    var ticking = false;
-    var last = -1;
-
-    function update() {
-      ticking = false;
-      var doc = document.documentElement;
-      var max = doc.scrollHeight - doc.clientHeight;
-      if (bar) bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
-      var line = window.innerHeight * 0.35;
-      var active = -1;
-      targets.forEach(function (t, i) { if (t && t.getBoundingClientRect().top <= line) active = i; });
-      // At the very bottom the last section may never reach the line.
-      if (max > 0 && window.scrollY >= max - 2) active = targets.length - 1;
-      links.forEach(function (a, i) {
-        a.classList.toggle('is-active', i === active);
-        if (i === active) a.setAttribute('aria-current', 'true');
-        else a.removeAttribute('aria-current');
-      });
-      // On narrow screens the links scroll sideways; keep the active one in view.
-      if (active !== last && active >= 0 && strip.scrollWidth > strip.clientWidth) {
-        strip.scrollLeft = links[active].offsetLeft - strip.offsetLeft - 8;
-      }
-      last = active;
-    }
-    function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    update();
-  })();
-</script>
-
-<script>
-  (function () {
-    var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
-    var show = function (el) { el.classList.add('is-visible'); };
-    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduced || !('IntersectionObserver' in window)) {
-      nodes.forEach(show);
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { show(e.target); io.unobserve(e.target); }
-      });
-    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.05 });
-    nodes.forEach(function (n) { io.observe(n); });
-  })();
-</script>
+<footer class="foot"><span>Kaustubh Trivedi</span><span>Dublin, IE</span></footer>
+</div>
+<script>{
+const b=document.getElementById('menu'),l=document.getElementById('links');
+const set=o=>{l.dataset.open=o;b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');b.querySelector('path').setAttribute('d',o?'M6 6l12 12M18 6L6 18':'M4 7h16M4 12h16M4 17h16')};
+b.addEventListener('click',()=>set(l.dataset.open!=='true'));
+l.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+}</script>
 </body>
 </html>

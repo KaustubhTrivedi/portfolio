@@ -7,206 +7,101 @@
 <meta name="description" content="Retrieval over my notes, projects and experience. Ask it something.">
 <link rel="canonical" href="https://portfolio.kaustubhsstuff.com/chat">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#F7F6F2">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231747E5'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' fill='%23F7F6F2' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script>
-  /* Applied before first paint so the page never flashes the wrong theme. */
-  (function () {
-    try {
-      var saved = localStorage.getItem('theme');
-      if (saved === 'dark' || saved === 'light') {
-        document.documentElement.setAttribute('data-theme', saved);
-      }
-    } catch (e) {}
-  })();
-</script>
+<meta name="theme-color" content="#f6f7f0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%239bd37a'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' fill='%231c2118' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 <style>
-  /* ---- Palette (mirrors index.html) ---- */
-  :root {
-    --bg: #F7F6F2;
-    --surface: #FFFFFF;
-    --ink: #16181A;
-    --ink-2: #3E4348;
-    --muted: #6B7075;
-    --faint: #9AA0A6;
-    --rule: #DEDBD4;
-    --rule-soft: #E8E5DE;
-    --rule-strong: #C6C2B9;
-    --accent: #1747E5;
-    --accent-strong: #133BBC;
-    --on-accent: #F7F6F2;
-    --error: #A6483C;
-    color-scheme: light;
-  }
-  :root[data-theme="dark"] {
-    --bg: #101113;
-    --surface: #17191C;
-    --ink: #ECEAE4;
-    --ink-2: #B2B7BC;
-    --muted: #8A9097;
-    --faint: #6E747B;
-    --rule: #2A2D32;
-    --rule-soft: #212429;
-    --rule-strong: #474C53;
-    --accent: #6E93FF;
-    --accent-strong: #8FACFF;
-    --on-accent: #0D0F12;
-    --error: #E08A7E;
-    color-scheme: dark;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #101113;
-      --surface: #17191C;
-      --ink: #ECEAE4;
-      --ink-2: #B2B7BC;
-      --muted: #8A9097;
-      --faint: #6E747B;
-      --rule: #2A2D32;
-      --rule-soft: #212429;
-      --rule-strong: #474C53;
-      --accent: #6E93FF;
-      --accent-strong: #8FACFF;
-      --on-accent: #0D0F12;
-      --error: #E08A7E;
-      color-scheme: dark;
-    }
-  }
+/* Duet tokens and components, copied from index.html. Light only. */
+@font-face{font-family:"Fraunces Soft";src:url(FrauncesSoft-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(HankenGrotesk-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;
+ --ink:#1c2118;
+ --ink-2:#4c5546;
+ --ink-3:#5d6656;
+ --paper:#ffffff;
+ --surface:#f6f7f0;
+ --surface-2:#eef0e4;
+ --line:#e3e6d6;
+ --line-control:#7a836f;
+ --action:#9bd37a;
+ --warm:#ffb59e;
+ --play:#f6dd6a;
+ --radius-card:20px;
+ --radius-pill:999px;
+ --text-body:clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+ --gap-page:clamp(0.625rem, 2vw, 1.5rem);
+ --gap-gutter:clamp(1.25rem, 6.5vw, 4rem);
+ --font-soft:"Fraunces Soft", Fraunces, Georgia, serif;
+ --font-plain:"Hanken Grotesk", system-ui, sans-serif}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--paper)}
+body{overflow:hidden;color:var(--ink);font:500 var(--text-body)/1.6 var(--font-plain);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.icon{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-  .theme-toggle {
-    appearance: none; background: transparent; border: 0; cursor: pointer;
-    padding: 0; color: inherit; font: inherit; letter-spacing: inherit;
-    text-transform: inherit; transition: color .15s ease;
-  }
-  .theme-toggle:hover { color: var(--accent); }
+/* The page is one fixed-height band; only the transcript scrolls. */
+.shell{display:flex;flex-direction:column;height:calc(100dvh - 2*var(--gap-page));margin:var(--gap-page);padding:clamp(1rem,2.5vw,1.75rem) var(--gap-gutter);border-radius:var(--radius-card);background:var(--surface)}
+.shell>*{flex:none;width:100%;max-width:860px;margin-inline:auto}
 
-  /* Cross-document view transitions. Chrome/Edge 126+ animate the navigation
-     between index.html and this page; everywhere else it is a plain navigation. */
-  @view-transition { navigation: auto; }
+.masthead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px}
+.wordmark{font:600 1.75rem/1.2 var(--font-soft);letter-spacing:-.03em;color:inherit;text-decoration:none;view-transition-name:vt-wordmark}
+.back{display:inline-flex;align-items:center;gap:12px;min-height:44px;color:inherit;text-underline-offset:4px;transition:gap .2s ease-in-out}
+.back:hover{gap:18px;text-decoration:none}
 
-  html, body { margin: 0; padding: 0; background: var(--bg); height: 100%; }
-  body {
-    -webkit-font-smoothing: antialiased;
-    color: var(--ink);
-    font-family: Inter,'Helvetica Neue',Helvetica,sans-serif;
-    font-size: 17px; line-height: 1.6; letter-spacing: -0.002em;
-    overflow: hidden;
-  }
-  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .15s ease; }
-  a:hover { color: var(--accent); }
-  ::selection { background: var(--accent); color: var(--on-accent); }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.titlebar{padding:clamp(1rem,3vh,2.25rem) 0 clamp(1rem,2.5vh,1.75rem)}
+.titlebar h1{margin:0;font:600 clamp(2rem,1.4rem + 2.6vw,3.25rem)/1.1 var(--font-soft);letter-spacing:-.03em;view-transition-name:vt-title}
+.plain{font-family:var(--font-plain);font-weight:400}
+.mark{position:relative;display:inline-block}
+.mark::after{content:"";position:absolute;inset:auto -.05em -.16em;height:.26em;pointer-events:none;background:var(--action);--shape:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 22' preserveAspectRatio='none'%3E%3Cpath d='M3 13C60 5 130 3 197 7M36 19C80 13 130 12 172 14' fill='none' stroke='%23000' stroke-width='2.8' stroke-linecap='round'/%3E%3C/svg%3E");-webkit-mask:var(--shape) center/100% 100% no-repeat;mask:var(--shape) center/100% 100% no-repeat}
+.titlebar p{margin:18px 0 0;max-width:60ch;color:var(--ink-2);text-wrap:pretty}
 
-  .mono { font-family: 'JetBrains Mono',ui-monospace,monospace; }
+/* Transcript: replies on the left, questions on the right */
+.shell>.transcript{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:18px;padding:8px 0 20px;scrollbar-width:thin;scrollbar-color:var(--line-control) transparent}
+.turn{flex:none;align-self:flex-start;max-width:min(66ch,92%)}
+.turn.user{align-self:flex-end;max-width:min(52ch,85%)}
+.who{margin:0 0 4px 4px;font-size:15px;line-height:1.4;color:var(--ink-3)}
+.turn.user .who{margin:0 4px 4px 0;text-align:right}
+.body{padding:12px 20px;border-radius:4px var(--radius-card) var(--radius-card) var(--radius-card);background:var(--paper);white-space:pre-wrap;overflow-wrap:anywhere;text-wrap:pretty}
+.turn.user .body{border-radius:var(--radius-card) 4px var(--radius-card) var(--radius-card);background:var(--play)}
+.turn.error .body{background:var(--warm)}
+.cursor{display:inline-block;width:8px;height:1.05em;border-radius:2px;vertical-align:-2px;background:var(--action);animation:blink 1.05s steps(2) infinite}
+@keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+/* Shown in the reply slot until the first words arrive. */
+.waiting{margin-left:10px;color:var(--ink-3)}
 
-  .shell {
-    display: flex; flex-direction: column; height: 100dvh;
-    max-width: 1120px; margin: 0 auto;
-    padding: 0 clamp(20px,6vw,96px);
-  }
+.composer{padding-top:14px}
+.suggestions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.suggestion{min-height:44px;padding:.4rem 1.1rem;border:0;border-radius:var(--radius-pill);background:none;box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink);font:500 1rem/1.4 var(--font-plain);cursor:pointer;transition:.2s ease-in-out}
+.suggestion:hover{background:var(--ink);color:var(--paper)}
+form{display:flex;align-items:flex-end;gap:12px;padding:8px 8px 8px 22px;border-radius:31px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--line-control)}
+form:focus-within{box-shadow:inset 0 0 0 3px var(--ink)}
+textarea{flex:1 1 auto;min-width:0;max-height:168px;padding:10px 0;border:0;outline:0;resize:none;background:none;color:var(--ink);font:inherit;line-height:1.5}
+textarea::placeholder{color:var(--ink-3);opacity:1}
+.send{flex:none;min-height:46px;padding:.6rem 1.6rem;border:0;border-radius:var(--radius-pill);background:var(--action);color:var(--ink);font:500 var(--text-body)/1.4 var(--font-plain);cursor:pointer;transition:.2s ease-in-out}
+.send:hover:not(:disabled){background:var(--ink);color:var(--paper)}
+.send:disabled{background:var(--surface-2);color:var(--ink-3);cursor:not-allowed}
+.hint{margin:8px 0 0 22px;font-size:15px;color:var(--ink-3)}
 
-  /* ---- Masthead: mirrors the index header rule ---- */
-  .masthead {
-    display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
-    border-bottom: 1px solid var(--rule); padding: clamp(20px,4vw,34px) 0 14px;
-    font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted);
-    flex: 0 0 auto;
-  }
-  .masthead .wordmark { view-transition-name: vt-wordmark; }
-  .masthead .meta { view-transition-name: vt-meta; }
+@media(max-width:600px){.wordmark{font-size:1.375rem}.masthead{gap:0 12px}.hint{display:none}.shell{padding-inline:1rem}.suggestions{gap:6px}.suggestion{padding-inline:.9rem}}
+/* Short screens, such as a phone with its keyboard open */
+@media(max-height:620px){.titlebar{padding:4px 0 12px}.titlebar h1{font-size:1.5rem}.titlebar p,.hint{display:none}.suggestions{flex-wrap:nowrap;overflow-x:auto;margin:0 -6px 6px;padding:6px;scrollbar-width:none}.suggestion{flex:none}}
 
-  .titlebar { flex: 0 0 auto; padding: clamp(22px,4vw,38px) 0 clamp(18px,3vw,28px); }
-  .titlebar h1 {
-    margin: 0; font-size: clamp(30px,5.5vw,52px); line-height: 1.02;
-    font-weight: 800; letter-spacing: -0.035em;
-    view-transition-name: vt-title;
-  }
-  .titlebar p { margin: 12px 0 0; max-width: 60ch; color: var(--ink-2); text-wrap: pretty; }
+/* The name and title morph between index.html and this page where supported. */
+@view-transition{navigation:auto}
+::view-transition-group(*) { animation-duration: .45s; animation-timing-function: cubic-bezier(.2,0,0,1); }
+::view-transition-old(root) { animation: vt-fade-out .3s cubic-bezier(.4,0,1,1) forwards; }
+::view-transition-new(root) { animation: vt-rise-in .45s cubic-bezier(0,0,.2,1) forwards; }
+@keyframes vt-fade-out { to { opacity: 0 } }
+@keyframes vt-rise-in { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
 
-  /* ---- Transcript ---- */
-  .transcript {
-    flex: 1 1 auto; overflow-y: auto; overscroll-behavior: contain;
-    border-top: 1px solid var(--rule);
-    padding: clamp(22px,3.5vw,34px) 0;
-    display: flex; flex-direction: column; gap: clamp(20px,3vw,30px);
-    scrollbar-width: thin; scrollbar-color: var(--rule-strong) transparent;
-  }
-  .turn { display: grid; grid-template-columns: 74px minmax(0,1fr); gap: 0 18px; max-width: 78ch; }
-  .turn .who {
-    font-family: 'JetBrains Mono',ui-monospace,monospace;
-    font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
-    line-height: 2.1; color: var(--muted);
-  }
-  .turn.user .who { color: var(--accent); }
-  .turn .body { min-width: 0; text-wrap: pretty; white-space: pre-wrap; overflow-wrap: anywhere; }
-  .turn.user .body { font-weight: 600; letter-spacing: -0.015em; color: var(--ink); }
-  .turn.bot .body { color: var(--ink-2); }
-  .turn.error .body { color: var(--error); }
+/* Newly streamed turns animate in via document.startViewTransition(). */
+::view-transition-new(.turn-enter) { animation: vt-rise-in .34s cubic-bezier(0,0,.2,1) forwards; }
 
-  @media (max-width: 640px) {
-    .turn { grid-template-columns: minmax(0,1fr); gap: 6px 0; }
-    .turn .who { line-height: 1.4; }
-  }
-
-  .cursor {
-    display: inline-block; width: 7px; height: 1.05em; vertical-align: -2px;
-    background: var(--accent); animation: blink 1.05s steps(2) infinite;
-  }
-  @keyframes blink { 0%,50% { opacity: 1 } 50.01%,100% { opacity: 0 } }
-
-  /* Shown in the reply slot until the first words arrive. */
-  .waiting { margin-left: 10px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-
-  /* ---- Composer ---- */
-  .composer { flex: 0 0 auto; border-top: 1px solid var(--rule); padding: clamp(16px,2.5vw,22px) 0 clamp(20px,4vw,32px); }
-
-  .suggestions { display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 14px; }
-  .suggestion {
-    cursor: pointer; background: transparent; color: var(--ink-2);
-    border: 1px solid var(--rule); padding: 8px 14px;
-    font-family: 'JetBrains Mono',ui-monospace,monospace;
-    font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase;
-    transition: border-color .15s ease, color .15s ease;
-  }
-  .suggestion:hover { border-color: var(--accent); color: var(--accent); }
-
-  form { display: flex; align-items: flex-end; gap: 14px; border: 1px solid var(--rule); background: var(--surface); padding: 12px 12px 12px 16px; transition: border-color .15s ease; }
-  form:focus-within { border-color: var(--accent); }
-  textarea {
-    flex: 1 1 auto; border: 0; outline: 0; resize: none; background: transparent;
-    font-family: inherit; font-size: 17px; line-height: 1.5; color: var(--ink);
-    max-height: 168px; padding: 6px 0;
-  }
-  textarea::placeholder { color: var(--faint); }
-  .send {
-    flex: 0 0 auto; border: 0; cursor: pointer; background: var(--accent); color: var(--on-accent);
-    font-family: 'JetBrains Mono',ui-monospace,monospace;
-    font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase;
-    padding: 12px 20px; transition: background .15s ease, opacity .15s ease;
-  }
-  .send:hover:not(:disabled) { background: var(--accent-strong); }
-  .send:disabled { opacity: .4; cursor: not-allowed; }
-  .hint { margin: 10px 0 0; font-family: 'JetBrains Mono',ui-monospace,monospace; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); }
-
-  /* ---- View transition choreography ---- */
-  ::view-transition-group(*) { animation-duration: .45s; animation-timing-function: cubic-bezier(.2,0,0,1); }
-  ::view-transition-old(root) { animation: vt-fade-out .3s cubic-bezier(.4,0,1,1) forwards; }
-  ::view-transition-new(root) { animation: vt-rise-in .45s cubic-bezier(0,0,.2,1) forwards; }
-  @keyframes vt-fade-out { to { opacity: 0 } }
-  @keyframes vt-rise-in { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
-
-  /* Newly streamed turns animate in via document.startViewTransition(). */
-  ::view-transition-new(.turn-enter) { animation: vt-rise-in .34s cubic-bezier(0,0,.2,1) forwards; }
-
-  @media (prefers-reduced-motion: reduce) {
-    ::view-transition-group(*),
-    ::view-transition-old(*),
-    ::view-transition-new(*) { animation: none !important; }
-    .cursor { animation: none }
-  }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none !important; }
+  .cursor { animation: none }
+}
 </style>
 <script src="posthog-config.js"></script>
 <script src="analytics.js" defer></script>
@@ -215,16 +110,13 @@
 
 <div class="shell">
 
-  <div class="masthead mono">
-    <span class="wordmark"><a href="/" style="text-decoration:none">Kaustubh Trivedi</a></span>
-    <span style="display:flex;align-items:baseline;gap:22px">
-      <span class="meta">Personal RAG — Ask</span>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Dark</button>
-    </span>
-  </div>
+  <header class="masthead">
+    <a class="wordmark" href="/">Kaustubh Trivedi</a>
+    <a class="back" href="/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>Back to portfolio</a>
+  </header>
 
   <div class="titlebar">
-    <h1>Ask it something</h1>
+    <h1><span class="plain">Ask it</span> <span class="mark">something</span></h1>
     <p>Retrieval over my notes, projects and working history. It answers from what it can actually find — if it doesn't know, it says so.</p>
   </div>
 
@@ -249,47 +141,6 @@
   </div>
 
 </div>
-
-<script>
-  /* Theme toggle. The stored choice wins; with nothing stored the page
-     follows the OS preference and the label tracks it live. */
-  (function () {
-    var root   = document.documentElement;
-    var btn    = document.querySelector('[data-theme-toggle]');
-    var meta   = document.querySelector('meta[name="theme-color"]');
-    var system = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-
-    function current() {
-      var set = root.getAttribute('data-theme');
-      if (set) return set;
-      return system && system.matches ? 'dark' : 'light';
-    }
-
-    function sync() {
-      var dark = current() === 'dark';
-      if (meta) meta.setAttribute('content', dark ? '#101113' : '#F7F6F2');
-      if (!btn) return;
-      btn.textContent = dark ? 'Light' : 'Dark';
-      btn.setAttribute('aria-pressed', String(dark));
-      btn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
-    }
-
-    if (btn) {
-      btn.addEventListener('click', function () {
-        var next = current() === 'dark' ? 'light' : 'dark';
-        root.setAttribute('data-theme', next);
-        try { localStorage.setItem('theme', next); } catch (e) {}
-        sync();
-      });
-    }
-    if (system && system.addEventListener) {
-      system.addEventListener('change', function () {
-        if (!root.getAttribute('data-theme')) sync();
-      });
-    }
-    sync();
-  })();
-</script>
 
 <script>
   (function () {
