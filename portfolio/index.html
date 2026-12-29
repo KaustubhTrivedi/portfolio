@@ -29,8 +29,10 @@
 <link rel="preload" as="image" href="portrait.webp?v=3" fetchpriority="high">
 <style>
 /* Duet tokens, Garden theme. Light only. */
-@font-face{font-family:"Fraunces Soft";src:url(FrauncesSoft-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Hanken Grotesk";src:url(HankenGrotesk-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Liffey Serif";src:url(LiffeySerif-Semibold.woff2) format("woff2");font-weight:500 600;font-display:swap}
+@font-face{font-family:"Liffey Sans";src:url(LiffeySans-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Liffey Sans";src:url(LiffeySans-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Liffey Sans";src:url(LiffeySans-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{color-scheme:light;
  --ink:#1c2118;
  --ink-2:#4c5546;
@@ -66,8 +68,8 @@
  --gap-section:clamp(2rem, 8vw, 7.5rem);
  --shadow-lift:0 30px 40px -15px rgba(40,30,30,0.22);
  --shadow-float:0 50px 80px -15px rgba(40,30,30,0.16);
- --font-soft:"Fraunces Soft", Fraunces, Georgia, serif;
- --font-plain:"Hanken Grotesk", system-ui, sans-serif}
+ --font-soft:"Liffey Serif", Georgia, serif;
+ --font-plain:"Liffey Sans", system-ui, sans-serif}
 /* Duet components. Every value comes from tokens.json. */
 .duet,.duet *{box-sizing:border-box}
 .duet{font:500 var(--text-body)/1.6 var(--font-plain);color:var(--ink);-webkit-font-smoothing:antialiased}
@@ -209,6 +211,7 @@ body{margin:0;background:var(--paper);overflow-x:clip}
  .stage .both{grid-column:2;align-self:center;margin:auto;transform:rotate(-90deg);height:36px}
  .state{grid-column:3;grid-row:2/6}
 }
+@media(max-width:350px){.node{padding-inline:2px;font-size:.875rem}}
 /* Experience and education entries */
 .entries{margin:0;padding:0;list-style:none}
 .entry{display:grid;grid-template-columns:13em minmax(0,1fr);gap:var(--space-2) var(--gap-gutter);padding:var(--space-5) 0;border-top:1px solid var(--line)}
