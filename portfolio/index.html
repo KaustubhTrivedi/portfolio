@@ -191,6 +191,7 @@ body{margin:0;background:var(--paper);overflow-x:clip}
 .contact{align-items:center}
 .contact .lead{margin-top:0!important}
 .address{margin-left:var(--space-1);color:var(--ink-2);user-select:all}
+.soon{margin-left:var(--space-1);color:var(--ink-3)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-1) var(--space-5);max-width:1200px;margin:auto;padding:var(--space-5) calc(var(--gap-page) + var(--gap-gutter));box-sizing:content-box;font-size:16px;color:var(--ink-3)}
 @media(max-width:820px){
  .hero,.split,.project{grid-template-columns:minmax(0,1fr)}
@@ -220,6 +221,7 @@ body{margin:0;background:var(--paper);overflow-x:clip}
 .when span{display:block}
 .entry h3{margin:0;font:600 var(--text-lead)/1.3 var(--font-soft);letter-spacing:-.02em}
 .org{color:var(--ink-2)}
+.org a{color:inherit;text-underline-offset:4px}
 .list{display:grid;gap:var(--space-1);max-width:66ch;margin:var(--space-3) 0 0;padding-left:1.2em;color:var(--ink-2)}
 .list li{text-wrap:pretty}
 .list li::marker{color:var(--line-control)}
@@ -301,11 +303,12 @@ body{margin:0;background:var(--paper);overflow-x:clip}
 <section class="duet-section" id="skills" data-track-section="skills"><div class="duet-inner split">
   <h2 class="duet-headline" data-aos="fade-up"><span class="duet-headline__plain">Here's what </span>I <span class="duet-mark duet-mark--wave">work with</span></h2>
   <dl class="facts">
-    <div data-aos="fade-up"><dt>Languages</dt><dd>Python, TypeScript, Java, Go</dd></div>
-    <div data-aos="fade-up"><dt>AI / LLM</dt><dd>Multi-agent systems, RAG, pgvector, model routing, OpenRouter, Cohere</dd></div>
-    <div data-aos="fade-up"><dt>Backend</dt><dd>FastAPI, Spring Boot, Next.js, Postgres</dd></div>
-    <div data-aos="fade-up"><dt>Infra</dt><dd>Docker, Kubernetes, Caddy, self-hosted homelab</dd></div>
-    <div data-aos="fade-up"><dt>Experience</dt><dd>~2 yrs commercial, LLM &amp; data science at Orcawise, MSc CS from TU Dublin</dd></div>
+    <div data-aos="fade-up"><dt>Languages</dt><dd>Python, TypeScript, Java, Go, Swift</dd></div>
+    <div data-aos="fade-up"><dt>AI / LLM</dt><dd>Multi-agent systems, RAG, ElevenLabs voice agents, real-time video avatars, model routing, OpenRouter, LlamaIndex, Chroma, pgvector, Cohere, Neo4j Relate</dd></div>
+    <div data-aos="fade-up"><dt>Backend</dt><dd>FastAPI, Spring Boot, Hono, Supabase, Postgres</dd></div>
+    <div data-aos="fade-up"><dt>Frontend</dt><dd>React, Next.js, Astro, TanStack Start</dd></div>
+    <div data-aos="fade-up"><dt>Infra</dt><dd>Docker, Kubernetes, GitHub Actions, Cloudflare Workers, Vercel, Caddy, self-hosted homelab</dd></div>
+    <div data-aos="fade-up"><dt>Experience</dt><dd>3 years commercial. Founding engineer at Magpie, contract engineer at CueX10, MSc CS from TU Dublin</dd></div>
     <div data-aos="fade-up"><dt>Open to</dt><dd>Mid-level roles, Dublin or remote in Ireland</dd></div>
   </dl>
 </div></section>
@@ -314,9 +317,29 @@ body{margin:0;background:var(--paper);overflow-x:clip}
 <section class="duet-section" id="experience" data-track-section="experience" style="padding-top:0"><div class="duet-inner">
   <div class="headed">
     <h2 class="duet-headline" data-aos="fade-up"><span class="duet-headline__plain">Here's where </span>I've <span class="duet-mark">worked</span></h2>
-    <p class="lead" data-aos="fade-up">About two years of commercial work across Ireland and India, from payments and real estate platforms to production LLM systems.</p>
+    <p class="lead" data-aos="fade-up">Three years of commercial work across Ireland and India, from payments and real estate platforms to voice agents and production LLM systems.</p>
   </div>
   <ol class="entries">
+    <li class="entry" data-aos="fade-up">
+      <div class="when">May 2026 – Present<span>Dublin, IE</span></div>
+      <div><h3>Founding Engineer</h3><p class="org">Magpie (<a href="https://talktomagpie.ai" data-track="company_link_clicked" data-track-target="magpie" rel="noopener">talktomagpie.ai</a>)</p>
+      <ul class="list">
+        <li>Co-built a voice role-play platform that trains hotel and retail staff, now in pilots. Staff talk to an AI customer, then get a scorecard and transcript.</li>
+        <li>Built the ElevenLabs voice agents behind 40 training scenarios.</li>
+        <li>Built single sign-on, a partner API and an admin panel so another company can offer the platform under its own brand.</li>
+      </ul>
+      <p class="stack">Built with Next.js, TypeScript, Supabase, PostgreSQL, ElevenLabs and Vercel</p></div>
+    </li>
+    <li class="entry" data-aos="fade-up">
+      <div class="when">July 2026 – Present<span>Dublin, IE</span></div>
+      <div><h3>Software Engineer (Contract)</h3><p class="org"><a href="https://cuex10.com" data-track="company_link_clicked" data-track-target="cuex10" rel="noopener">CueX10</a></p>
+      <ul class="list">
+        <li>Took over an early prototype as the only engineer and got it to a live client pilot in about a month. It guides prospects through a sales consultation, scores them and sends qualified leads to HubSpot.</li>
+        <li>Tightened tenant isolation and prompt-injection defences after a security audit, before launch.</li>
+        <li>Raised retrieval hit rate from 65% to 91% on 100 labelled pilot queries by adding intent classification and reranking.</li>
+      </ul>
+      <p class="stack">Built with React, TypeScript, Supabase, PostgreSQL, Gemini and HubSpot</p></div>
+    </li>
     <li class="entry" data-aos="fade-up">
       <div class="when">Sept 2025 – June 2026<span>Dublin, IE</span></div>
       <div><h3>Data Scientist Intern (Custom LLM Scientist)</h3><p class="org">Orcawise</p>
@@ -358,7 +381,7 @@ body{margin:0;background:var(--paper);overflow-x:clip}
       <p class="lead">Multi-agent resume tailoring that refuses to invent experience. Open source.</p>
       <ul class="list">
         <li>A generation agent drafts the resume; a separate QA agent checks every claim against the source resume and rejects anything unsupported.</li>
-        <li>Next.js frontend, FastAPI and Celery backend, LangChain and OpenRouter across several model providers. Output is typeset RenderCV YAML.</li>
+        <li>React frontend, Hono API and Python agents, with LangChain and OpenRouter across several model providers. Output is typeset RenderCV YAML.</li>
         <li>Self-hosted on my homelab behind a reverse proxy.</li>
       </ul>
       <details class="more">
@@ -368,7 +391,7 @@ body{margin:0;background:var(--paper);overflow-x:clip}
         <p>So Rendure runs a two-stage Generation to QA pipeline. The generation agent produces a candidate resume; a separate QA agent audits every claim back to the source resume under strict grounding rules and rejects anything unsupported. Splitting these into two agents with opposing incentives works far better than one agent asked politely to be accurate.</p>
       </div>
       </details>
-      <p class="stack">Built with Next.js, FastAPI, Celery, LangChain and RenderCV</p>
+      <p class="stack">Built with React, Hono, Python, LangChain, PostgreSQL and RenderCV</p>
       <div class="row">
         <a class="duet-button" href="https://rendure.kaustubhsstuff.com/#run" data-track="project_link_clicked" data-track-target="live" rel="noopener">Try it live</a>
         <a class="duet-button duet-button--outline" href="https://github.com/KaustubhTrivedi/rendure-v2" data-track="project_link_clicked" data-track-target="source" rel="noopener">Read the source</a>
@@ -386,6 +409,56 @@ body{margin:0;background:var(--paper);overflow-x:clip}
     </svg>
   </article>
 </div></section>
+
+<!-- Work: Consequence -->
+<section class="duet-section"><article class="duet-inner project" data-track-section="consequence">
+  <div data-aos="fade-right">
+    <h3 class="duet-tile__title">Consequence</h3>
+    <p class="lead">A simulation engine where every decision has a traceable cause. Nov – Dec 2026.</p>
+    <ul class="list">
+        <li>Built for the Relate by Neo4j hackathon. You run a hotel crisis or a production outage by voice or text, and earlier decisions come back later.</li>
+        <li>The LLM only proposes actions. A rules engine checks each one, applies it and records what it caused in a graph.</li>
+        <li>You can fork any run at an earlier decision and compare the two outcomes.</li>
+      </ul>
+    <p class="stack">Built with Python, FastAPI, Neo4j Relate, React and TanStack Start</p>
+    <div class="row"><a class="duet-button duet-button--outline" href="https://github.com/KaustubhTrivedi/Consequence" data-track="project_link_clicked" data-track-target="source" rel="noopener">Read the source</a><span class="soon">Demo video coming soon</span></div>
+  </div>
+  <svg class="art" data-aos="fade-left" viewBox="0 0 400 340" role="img" aria-label="A chain of decisions that forks into two timelines with different outcomes">
+    <rect width="400" height="340" rx="16" style="fill:var(--play)"/>
+    <g style="stroke:var(--on-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M82 170h72M178 156c30-46 44-60 78-64M280 90h46"/>
+      <path d="M178 184c30 46 44 60 78 64M280 250h46" stroke-dasharray="2 11"/>
+      <g style="fill:var(--paper)"><circle cx="62" cy="170" r="22"/><circle cx="268" cy="90" r="20"/><circle cx="268" cy="250" r="20"/></g>
+      <circle cx="168" cy="170" r="26" style="fill:var(--on-accent)"/><path d="M158 170h20M171 162l8 8-8 8" style="stroke:var(--paper)"/>
+      <circle cx="338" cy="90" r="24" style="fill:var(--action)"/><path d="M328 91l7 7 13-15"/>
+      <circle cx="338" cy="250" r="24" style="fill:var(--warm)"/><path d="M330 242l16 16M346 242l-16 16"/>
+    </g>
+  </svg>
+</article></section>
+
+<!-- Work: MacSTT -->
+<section class="duet-band"><article class="duet-inner project flip" data-track-section="macstt">
+  <svg class="art" data-aos="fade-right" viewBox="0 0 400 340" role="img" aria-label="A sound wave turning into lines of text inside a Mac window">
+    <rect width="400" height="340" rx="16" style="fill:var(--warm)"/>
+    <g style="stroke:var(--on-accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="50" y="50" width="300" height="240" rx="16" style="fill:var(--paper)"/><path d="M50 92h300"/>
+      <circle cx="76" cy="71" r="6" style="fill:var(--warm)"/><circle cx="98" cy="71" r="6" style="fill:var(--play)"/><circle cx="120" cy="71" r="6" style="fill:var(--action)"/>
+      <path d="M84 144v12M108 130v40M132 118v64M156 136v28M180 122v56M204 112v76M228 132v36M252 122v56M276 138v24M300 128v44M320 145v10" stroke-width="7"/>
+      <path d="M82 220h206M82 243h236M82 266h142" stroke-width="7" style="stroke:var(--line-control)"/>
+    </g>
+  </svg>
+  <div data-aos="fade-left">
+    <h3 class="duet-tile__title">MacSTT</h3>
+    <p class="lead">Private speech-to-text for macOS. Audio never leaves your Mac. July 2026.</p>
+    <ul class="list">
+        <li>Native Swift app that transcribes files, microphone recordings and meetings with local whisper.cpp or MLX models.</li>
+        <li>Saves meeting audio in short segments, so a crash loses only the unfinished end.</li>
+        <li>Exports text, SRT, WebVTT or JSON, and installs through Homebrew. Apple hasn't notarised it, so macOS shows a warning when you first open it.</li>
+      </ul>
+    <p class="stack">Built with Swift, whisper.cpp, MLX and ScreenCaptureKit</p>
+    <div class="row"><a class="duet-button duet-button--outline" href="https://github.com/KaustubhTrivedi/MacSTT" data-track="project_link_clicked" data-track-target="source" rel="noopener">Read the source</a></div>
+  </div>
+</article></section>
 
 <!-- Work: orchestration -->
 <section class="duet-section"><article class="duet-inner" data-track-section="orchestration">
@@ -453,8 +526,8 @@ body{margin:0;background:var(--paper);overflow-x:clip}
 <!-- Work: Magpie -->
 <section class="duet-section"><article class="duet-inner project" data-track-section="magpie">
   <div data-aos="fade-right">
-    <h3 class="duet-tile__title">Magpie</h3>
-    <p class="lead">A geospatial web app mapping public amenities. MSc final project, Sept – Dec 2024.</p>
+    <h3 class="duet-tile__title">Magpie (MSc project)</h3>
+    <p class="lead">A geospatial web app mapping public amenities. Sept – Dec 2024.</p>
     <ul class="list">
         <li>Led the frontend in Next.js, React and TypeScript against Go REST APIs, handling 58,000+ spatial data points.</li>
         <li>PostGIS spatial queries for accuracy and map responsiveness; built to WCAG accessibility standards.</li>
@@ -508,8 +581,8 @@ body{margin:0;background:var(--paper);overflow-x:clip}
   <div>
   <h2 class="duet-headline" data-aos="fade-up"><span class="duet-headline__plain">A little more </span>about <span class="duet-mark duet-mark--ring">me</span></h2>
   <div class="prose big" data-aos="fade-up">
-    <p>Full stack engineer, roughly two years commercial experience across Ireland and India. MSc in Computer Science from TU Dublin.</p>
-    <p>Most recently I did LLM and data science work at Orcawise in Dublin. Before that I built a production real estate platform and payment processing infrastructure.</p>
+    <p>Full stack engineer with three years of commercial experience across Ireland and India. MSc in Computer Science from TU Dublin.</p>
+    <p>I'm a founding engineer at Magpie, where I build voice training for hotel and retail staff, and I'm the only engineer at CueX10. Before that I did LLM and data science work at Orcawise in Dublin. Earlier, I built a production real estate platform and payment processing infrastructure.</p>
     <p>I run a homelab and write about self-hosting and agent tooling as rackgremlin. Comfortable in Java/Spring Boot, Python/FastAPI, TypeScript/Next.js, Go, Postgres, Docker and Kubernetes.</p>
   </div>
 </div>
